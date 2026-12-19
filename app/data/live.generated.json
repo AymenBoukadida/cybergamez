@@ -1,40 +1,37 @@
 {
-  "syncedAt": "2026-12-19T12:04:42.634Z",
+  "syncedAt": "2026-12-19T17:03:32.707Z",
   "source": "Steam Store + Epic Games Store + CheapShark",
   "featured": "elden-ring",
   "trending": [
     "elden-ring",
     "baldurs-gate-3",
-    "defilade",
-    "bodycam",
-    "call-of-duty-modern-warfare-4"
+    "defilade"
   ],
   "newReleases": [
+    "solenoid",
+    "the-battle-of-santa-claus",
+    "digital-bench",
+    "not-sunk-yet",
+    "doodle-academy",
     "voices-lie",
-    "wonils-auto-sound-router",
-    "general",
-    "mandem-wars",
-    "nobunaga-arena",
-    "ling-player",
-    "dwarf-forge",
-    "cargo-boats",
-    "basecoat-mini-painting-studio",
-    "crack-toss-tm"
+    "astral-core",
+    "life-ruckus",
+    "rubblebound"
   ],
   "deals": [
     "elden-ring",
     "baldurs-gate-3",
-    "cyberpunk-2077",
     "bodycam",
-    "resident-evil-requiem",
-    "red-dead-redemption-2"
+    "cyberpunk-2077",
+    "red-dead-redemption-2",
+    "resident-evil-requiem"
   ],
   "freebies": {
     "current": [
-      "epic-plateup"
+      "epic-1000xresist"
     ],
     "upcoming": [
-      "epic-mystery-game-4-holiday-sale-2026"
+      "epic-mystery-game-5-holiday-sale-2026"
     ]
   },
   "weekly": {
@@ -42,22 +39,22 @@
       "deals": [
         "no-fair-play",
         "gatlin",
-        "food-fight",
         "fppb",
-        "eggpan-a-sokoban-adventure"
+        "eggpan-a-sokoban-adventure",
+        "food-fight"
       ],
       "endsAt": "2026-12-21T18:00:00.000Z"
     }
   },
   "news": [
     {
-      "title": "1.0 is here · Steam Workshop is open",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463741081",
-      "publishedAt": "2026-12-19T11:22:30.000Z",
+      "title": "The demo has been officially decommissioned",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463741730",
+      "publishedAt": "2026-12-19T15:53:33.000Z",
       "source": "Community Announcements",
-      "summary": "VOICES LIE has left Early Access and remains free to play. Thank you to everyone who’s played! Subscribe to Harbor Watch in the Steam Workshop, then enable it in Mods and apply your changes. Watch one player each night…",
-      "gameSlug": "voices-lie",
-      "gameTitle": "VOICES LIE"
+      "summary": "The demo has been officially decommissioned. It had become very outdated in every aspect and was no longer a true representation of the early access version. Unfortunately, I had to decommission it because it wasn't…",
+      "gameSlug": "defilade",
+      "gameTitle": "Defilade"
     },
     {
       "title": "Patch Fixes + Balance + Map Edge: v0.1.250",
@@ -65,15 +62,6 @@
       "publishedAt": "2026-12-18T19:06:41.000Z",
       "source": "Community Announcements",
       "summary": "new - the land past the edge of the map now carries the map on into rolling fog, on snow, desert and grassland, in every mode and at every zoom. before the ground was stretched out flat past the edge - a river that runs…",
-      "gameSlug": "defilade",
-      "gameTitle": "Defilade"
-    },
-    {
-      "title": "Patch Fixes + Wiki + Stop Order: v0.1.249",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733247",
-      "publishedAt": "2026-12-17T19:33:23.000Z",
-      "source": "Community Announcements",
-      "summary": "new - WIKI on the main menu. it explains every game mode, supply, orders, how soldiers fight, the wounded, prisoners and ranks, and it has a page for every building, defence and unit. under each unit it shows the card…",
       "gameSlug": "defilade",
       "gameTitle": "Defilade"
     },
@@ -112,15 +100,6 @@
       "summary": "Одним из ключевых источников вдохновения для романтических линий в Baldur's Gate 3 стало моддерское сообщество классических частей серии. Об этом в интервью подкасту FRVR рассказал нарративный дизайнер Бодлер Уэлч,…",
       "gameSlug": "baldurs-gate-3",
       "gameTitle": "Baldur's Gate 3"
-    },
-    {
-      "title": "Bug Fixes and Stability Patch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989841",
-      "publishedAt": "2026-11-27T14:24:40.000Z",
-      "source": "Community Announcements",
-      "summary": "Fixed edge cases across Night resolution, role abilities, Chair Election, and post-match recap records, including clearer Chair vote, voided ballot, and public Notary reveal entries Improved multiplayer synchronization,…",
-      "gameSlug": "voices-lie",
-      "gameTitle": "VOICES LIE"
     }
   ],
   "games": [
@@ -219,69 +198,144 @@
       "priceCompared": true
     },
     {
-      "slug": "bodycam",
+      "slug": "solenoid",
       "store": "steam",
-      "steamAppId": 2406770,
-      "title": "Bodycam",
-      "description": "Bodycam is the first tactical multiplayer FPS with a true body-camera view in Unreal Engine 5. Close-quarters combats feel raw and loud. Every angle, callout, and bullet matters. Play Deathmatch, Team Deathmatch, and Wingman on photoreal maps where teamplay, tactics, and clutch skill are key.",
+      "steamAppId": 4980300,
+      "title": "Solenoid",
+      "description": "Pip crash-lands in a solar system hidden in the dark. Mine drifting rocks with your pickaxe, carry your lantern out into the dark, wake the sleepers waiting there and grow a village on your little home world. A cozy space-mining adventure where nothing can hurt you.",
       "genres": [
-        "Action",
-        "Indie",
-        "Massively Multiplayer"
+        "Free To Play"
       ],
-      "releaseDate": "Jun 7, 2024",
+      "releaseDate": "Dec 19, 2026",
       "developers": [
-        "Reissad"
+        "Austin Spraggins"
       ],
-      "storeUrl": "https://store.steampowered.com/app/2406770/",
-      "priceLabel": "$24.99",
-      "originalPriceLabel": "$33.32",
-      "discountPercent": 25,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "storeUrl": "https://store.steampowered.com/app/4980300/",
+      "priceLabel": "Free to play",
+      "discountPercent": 0,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/5dfbe6ae4a7e37e0ab4ff246a37ff129c2903284/header.jpg?t=1797696959",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/13eabddcefcde5cbd0d28243813fab103a4fdd00/ss_13eabddcefcde5cbd0d28243813fab103a4fdd00.1920x1080.jpg?t=1797696959",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/5dfbe6ae4a7e37e0ab4ff246a37ff129c2903284/header.jpg?t=1797696959",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.1920x1080.jpg?t=1797531809",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.1920x1080.jpg?t=1797531809"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/13eabddcefcde5cbd0d28243813fab103a4fdd00/ss_13eabddcefcde5cbd0d28243813fab103a4fdd00.1920x1080.jpg?t=1797696959",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/42777126d62cd62d2b6f08eecb4fcc20411f0417/ss_42777126d62cd62d2b6f08eecb4fcc20411f0417.1920x1080.jpg?t=1797696959",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/ee7da1b6df152a8bfce131ce8626728e0f360981/ss_ee7da1b6df152a8bfce131ce8626728e0f360981.1920x1080.jpg?t=1797696959"
       ],
-      "free": null,
-      "priceCompared": true
+      "free": null
     },
     {
-      "slug": "call-of-duty-modern-warfare-4",
+      "slug": "the-battle-of-santa-claus",
       "store": "steam",
-      "steamAppId": 4435490,
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "description": "War erupts on the Korean Peninsula as North Korea launches an invasion that threatens to destabilize the world in Call of Duty®: Modern Warfare® 4.",
+      "steamAppId": 5670490,
+      "title": "The Battle of Santa Claus",
+      "description": "Become a formidable Santa Claus in a survival game where Christmas magic is your arsenal. Battle hordes of toys, winter creatures and armed cookies. Evolve your weapons, open presents and challenge Charbon to save Christmas Eve.",
       "genres": [
-        "Action"
+        "Action",
+        "Indie"
       ],
-      "releaseDate": "Oct 22, 2026",
+      "releaseDate": "Dec 19, 2026",
       "developers": [
-        "Infinity Ward",
-        "Beenox",
-        "Digital Legends",
-        "Activision Shanghai",
-        "Raven Software",
-        "Treyarch",
-        "Sledgehammer Games",
-        "High Moon Studios"
+        "Christmas Games"
       ],
-      "storeUrl": "https://store.steampowered.com/app/4435490/",
-      "priceLabel": "$48.99",
-      "originalPriceLabel": "$69.99",
-      "discountPercent": 30,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+      "storeUrl": "https://store.steampowered.com/app/5670490/",
+      "priceLabel": "$13.49",
+      "originalPriceLabel": "$14.99",
+      "discountPercent": 10,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/a647ccf286a923933458719efd6adc0c7931642b/header.jpg?t=1797692278",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/92faeb5c148801657af970c34f19f2041696817a/ss_92faeb5c148801657af970c34f19f2041696817a.1920x1080.jpg?t=1797692278",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/a647ccf286a923933458719efd6adc0c7931642b/header.jpg?t=1797692278",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1797360964"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/92faeb5c148801657af970c34f19f2041696817a/ss_92faeb5c148801657af970c34f19f2041696817a.1920x1080.jpg?t=1797692278",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/ab56a9ea2b2534adf97d14ef96c386d5e95b1ad9/ss_ab56a9ea2b2534adf97d14ef96c386d5e95b1ad9.1920x1080.jpg?t=1797692278",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670490/67f1a5d54db071e3a625a0b5eabbf0519b7c3ba4/ss_67f1a5d54db071e3a625a0b5eabbf0519b7c3ba4.1920x1080.jpg?t=1797692278"
       ],
-      "free": null,
-      "priceCompared": true
+      "free": null
+    },
+    {
+      "slug": "digital-bench",
+      "store": "steam",
+      "steamAppId": 5767180,
+      "title": "Digital Bench",
+      "description": "Wire real logic chips into counters, a traffic light and a working 8-bit computer. 78 puzzles take you from one gate lighting an LED to a CPU running its own program, with a scope and logic analyzer on every board. Lessons and hints when you want them, a sandbox when you don't.",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Dec 19, 2026",
+      "developers": [
+        "Zebel Labs"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5767180/",
+      "priceLabel": "$12.74",
+      "originalPriceLabel": "$14.99",
+      "discountPercent": 15,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/34acab6ebd0975ac8834e242c74e0f67d7be1a68/header.jpg?t=1797691672",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/f6f312a75ac795d87716f91d693839c456aee5b3/ss_f6f312a75ac795d87716f91d693839c456aee5b3.1920x1080.jpg?t=1797691672",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/34acab6ebd0975ac8834e242c74e0f67d7be1a68/header.jpg?t=1797691672",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/f6f312a75ac795d87716f91d693839c456aee5b3/ss_f6f312a75ac795d87716f91d693839c456aee5b3.1920x1080.jpg?t=1797691672",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/18327daaf1571079c209afde329747d95cee8ebe/ss_18327daaf1571079c209afde329747d95cee8ebe.1920x1080.jpg?t=1797691672",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767180/e573c9cf92f6d92c30123481b08cae7b60beb547/ss_e573c9cf92f6d92c30123481b08cae7b60beb547.1920x1080.jpg?t=1797691672"
+      ],
+      "free": null
+    },
+    {
+      "slug": "not-sunk-yet",
+      "store": "steam",
+      "steamAppId": 5658460,
+      "title": "Not Sunk Yet!",
+      "description": "Fish, dive for treasure and build up your raft with up to three friends. When night falls and the sharks start tearing up the deck, grab a gun or a hammer and help your crew stay afloat.",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "releaseDate": "Dec 19, 2026",
+      "developers": [
+        "Nam Dev"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5658460/",
+      "priceLabel": "$8.49",
+      "originalPriceLabel": "$9.99",
+      "discountPercent": 15,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/46b1dc12d9631d3cc15c42eb0fc9e4d048c8b46a/header.jpg?t=1797691443",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/334158a2d027e9040e1e7032ae7cda00d3dc7c0e/ss_334158a2d027e9040e1e7032ae7cda00d3dc7c0e.1920x1080.jpg?t=1797691443",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/46b1dc12d9631d3cc15c42eb0fc9e4d048c8b46a/header.jpg?t=1797691443",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/334158a2d027e9040e1e7032ae7cda00d3dc7c0e/ss_334158a2d027e9040e1e7032ae7cda00d3dc7c0e.1920x1080.jpg?t=1797691443",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/b1b373f5da033cc8fdda5f0eb5df791f565e3208/ss_b1b373f5da033cc8fdda5f0eb5df791f565e3208.1920x1080.jpg?t=1797691443",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/0f39ac2f1758147e1447df86a4a4197901478eb5/ss_0f39ac2f1758147e1447df86a4a4197901478eb5.1920x1080.jpg?t=1797691443"
+      ],
+      "free": null
+    },
+    {
+      "slug": "doodle-academy",
+      "store": "steam",
+      "steamAppId": 5125370,
+      "title": "Doodle Academy",
+      "description": "Doodle Academy is a school card autobattler. Open packs, fuse cards to upgrade or change their class, and set your lineup for auto battles. Solve a library mystery with Lin Yao or face other players’ teams in async ranked play.",
+      "genres": [
+        "Casual",
+        "Strategy"
+      ],
+      "releaseDate": "Dec 19, 2026",
+      "developers": [
+        "CC社"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5125370/",
+      "priceLabel": "$5.39",
+      "originalPriceLabel": "$5.99",
+      "discountPercent": 10,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/6228f3a5c7169907bcaec502e687c0c051337d23/header.jpg?t=1797687059",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/2afe1a086b603c838ef659ef56c3e1870cdcfe46/ss_2afe1a086b603c838ef659ef56c3e1870cdcfe46.1920x1080.jpg?t=1797687059",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/6228f3a5c7169907bcaec502e687c0c051337d23/header.jpg?t=1797687059",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/2afe1a086b603c838ef659ef56c3e1870cdcfe46/ss_2afe1a086b603c838ef659ef56c3e1870cdcfe46.1920x1080.jpg?t=1797687059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/94abe01859b679dde0bf36a15b076ccf33367d69/ss_94abe01859b679dde0bf36a15b076ccf33367d69.1920x1080.jpg?t=1797687059",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/51df304b7622fbd3f3be14567f4e9272799e8318/ss_51df304b7622fbd3f3be14567f4e9272799e8318.1920x1080.jpg?t=1797687059"
+      ],
+      "free": null
     },
     {
       "slug": "voices-lie",
@@ -312,257 +366,119 @@
       "free": null
     },
     {
-      "slug": "wonils-auto-sound-router",
+      "slug": "astral-core",
       "store": "steam",
-      "steamAppId": 5024160,
-      "title": "Wonils Auto Sound Router",
-      "description": "VR auto-switch changes your audio the moment SteamVR, Meta Link, or Pico Connect starts 𓅪 and restores it exactly when you exit, even after a crash. Switch audio outputs and microphones in one click. Acoustic pairing finds the right mic automatically.",
+      "steamAppId": 5260470,
+      "title": "Astral Core",
+      "description": "Build your empire. Name a star. Leave your mark on the universe forever. Explore space in this incremental idle game. Visit other players' stars, conquer their systems, discover powerful synergies, and automate your space empire.",
       "genres": [
-        "Free To Play",
-        "Utilities"
+        "Indie",
+        "Simulation"
       ],
       "releaseDate": "Dec 19, 2026",
       "developers": [
-        "wonil87"
+        "movida"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5024160/",
-      "priceLabel": "Free to play",
+      "storeUrl": "https://store.steampowered.com/app/5260470/",
+      "priceLabel": "$6.99",
       "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/48d62b8e81a4d8cf001b420eb9ba82b7b31ac283/header.jpg?t=1797671429",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/774d5824a39155cb3e48ba929a2a145ce6705479/ss_774d5824a39155cb3e48ba929a2a145ce6705479.1920x1080.jpg?t=1797671429",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/48d62b8e81a4d8cf001b420eb9ba82b7b31ac283/header.jpg?t=1797671429",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/b8db897d96e1b886d1cebf90a2a14579c49cfff7/header.jpg?t=1797673978",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/6a3e2431e018c17f82c68113e8250978e5fc90d3/ss_6a3e2431e018c17f82c68113e8250978e5fc90d3.1920x1080.jpg?t=1797673978",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/b8db897d96e1b886d1cebf90a2a14579c49cfff7/header.jpg?t=1797673978",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/774d5824a39155cb3e48ba929a2a145ce6705479/ss_774d5824a39155cb3e48ba929a2a145ce6705479.1920x1080.jpg?t=1797671429",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/42db1f4093b668177e5cd91b2c9e231387ac791c/ss_42db1f4093b668177e5cd91b2c9e231387ac791c.1920x1080.jpg?t=1797671429",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5024160/db7d2a7e74a1345afcc0d0bdb9c9b8ce606f54b2/ss_db7d2a7e74a1345afcc0d0bdb9c9b8ce606f54b2.1920x1080.jpg?t=1797671429"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/6a3e2431e018c17f82c68113e8250978e5fc90d3/ss_6a3e2431e018c17f82c68113e8250978e5fc90d3.1920x1080.jpg?t=1797673978",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/c0c06157dd23d571727451d04f909048977e2a0a/ss_c0c06157dd23d571727451d04f909048977e2a0a.1920x1080.jpg?t=1797673978",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/5ac2a12aced21503f9578eb4b617bc0d5e55e35e/ss_5ac2a12aced21503f9578eb4b617bc0d5e55e35e.1920x1080.jpg?t=1797673978"
       ],
       "free": null
     },
     {
-      "slug": "general",
+      "slug": "life-ruckus",
       "store": "steam",
-      "steamAppId": 5561930,
-      "title": "General",
-      "description": "Lead a country in a turn-based strategy game on randomly generated maps. Build your economy, fund research and command generals as borders change year by year. Play against AI, challenge friends online or share one computer. Free, with no ads.",
-      "genres": [
-        "Indie",
-        "Strategy",
-        "Free To Play"
-      ],
-      "releaseDate": "Dec 19, 2026",
-      "developers": [
-        "Aleksandr Arkharov"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5561930/",
-      "priceLabel": "Free to play",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/5541eeffe38f109afe7b171eef7a0e94d999075a/header.jpg?t=1797679392",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/4a6b5217b099f38fcf8c656530407e4a7872f400/ss_4a6b5217b099f38fcf8c656530407e4a7872f400.1920x1080.jpg?t=1797667476",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/5541eeffe38f109afe7b171eef7a0e94d999075a/header.jpg?t=1797679392",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/4a6b5217b099f38fcf8c656530407e4a7872f400/ss_4a6b5217b099f38fcf8c656530407e4a7872f400.1920x1080.jpg?t=1797667476",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/1f5f1a4612bd4f9b1d7a4b86b8cfabd228ee7854/ss_1f5f1a4612bd4f9b1d7a4b86b8cfabd228ee7854.1920x1080.jpg?t=1797667476",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/98bcd6ec42168b7e7e8d5b0a0fce7aa7a4c4ba48/ss_98bcd6ec42168b7e7e8d5b0a0fce7aa7a4c4ba48.1920x1080.jpg?t=1797667476"
-      ],
-      "free": null
-    },
-    {
-      "slug": "mandem-wars",
-      "store": "steam",
-      "steamAppId": 5658570,
-      "title": "Mandem Wars",
-      "description": "Get ready to battle it out in the estates of London in this buddy comedy crime drama. Run with the mandem through a raw story campaign of shootouts, car chases and brawls, then take it online in 8v8 PvP or hold off the dead in co-op Zombies. Loud, violent and properly funny.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "releaseDate": "Dec 19, 2026",
-      "developers": [
-        "Red Muffin Gaming"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5658570/",
-      "priceLabel": "$4.99",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/24f613f2c89916075a2d93722933dc292b7e4f07/header.jpg?t=1797667330",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/adc1d15fcdc8f32b8fa75eb701af01884be5e73c/ss_adc1d15fcdc8f32b8fa75eb701af01884be5e73c.1920x1080.jpg?t=1797667330",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/24f613f2c89916075a2d93722933dc292b7e4f07/header.jpg?t=1797667330",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/adc1d15fcdc8f32b8fa75eb701af01884be5e73c/ss_adc1d15fcdc8f32b8fa75eb701af01884be5e73c.1920x1080.jpg?t=1797667330",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/38114800b2743b162a5d695a6e9bef30ad3c0085/ss_38114800b2743b162a5d695a6e9bef30ad3c0085.1920x1080.jpg?t=1797667330",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/dfd3c97a777a3994d682bf4db3518dd208296f7c/ss_dfd3c97a777a3994d682bf4db3518dd208296f7c.1920x1080.jpg?t=1797667330"
-      ],
-      "free": null
-    },
-    {
-      "slug": "nobunaga-arena",
-      "store": "steam",
-      "steamAppId": 5641330,
-      "title": "Nobunaga Arena",
-      "description": "Nobunaga Arena is a 5v5 MOBA set in Sengoku Japan. Pick a warlord, earn gold, and adapt your build. Chain skills with active items, deliver gear by horse, and call in reinforcements. Work with your team to push lanes, take down towers, and destroy the enemy base.",
-      "genres": [
-        "Action",
-        "Indie",
-        "Strategy"
-      ],
-      "releaseDate": "Dec 18, 2026",
-      "developers": [
-        "Nobunaga Games"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5641330/",
-      "priceLabel": "Free to play",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1797666410",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/34dbad7aae8f5c95641af6825fc080b6d9dbdba9/ss_34dbad7aae8f5c95641af6825fc080b6d9dbdba9.1920x1080.jpg?t=1797666410",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1797666410",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/34dbad7aae8f5c95641af6825fc080b6d9dbdba9/ss_34dbad7aae8f5c95641af6825fc080b6d9dbdba9.1920x1080.jpg?t=1797666410",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/ec9e158833ea416864138d68c89ee0d1a7aea99e/ss_ec9e158833ea416864138d68c89ee0d1a7aea99e.1920x1080.jpg?t=1797666410",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/19d8016f0b543e98c247539c2aece38d3b572237/ss_19d8016f0b543e98c247539c2aece38d3b572237.1920x1080.jpg?t=1797666410"
-      ],
-      "free": null
-    },
-    {
-      "slug": "ling-player",
-      "store": "steam",
-      "steamAppId": 4496780,
-      "title": "Ling Player",
-      "description": "Ling Player is a local music player supporting FLAC, APE, DSD, MP3, AAC, and more. Features: CUE sheet parsing, group shuffle, real-time spectrum visualization, customizable interface with transparency and custom wallpapers—all for a personalized listening experience.",
-      "genres": [
-        "Utilities"
-      ],
-      "releaseDate": "Dec 18, 2026",
-      "developers": [
-        "lfeng"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4496780/",
-      "priceLabel": "$2.39",
-      "originalPriceLabel": "$2.99",
-      "discountPercent": 20,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/9ec69441ed1b86e5e304bc6172a79c6b159c935a/header.jpg?t=1797663832",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/58f2bcd4e01b93a59ea4180702deae31cb4e0041/ss_58f2bcd4e01b93a59ea4180702deae31cb4e0041.1920x1080.jpg?t=1797663832",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/9ec69441ed1b86e5e304bc6172a79c6b159c935a/header.jpg?t=1797663832",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/58f2bcd4e01b93a59ea4180702deae31cb4e0041/ss_58f2bcd4e01b93a59ea4180702deae31cb4e0041.1920x1080.jpg?t=1797663832",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/02fe447311a5dff1fd4d8f742edb2ae757af340d/ss_02fe447311a5dff1fd4d8f742edb2ae757af340d.1920x1080.jpg?t=1797663832",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4496780/22d7d70ee0c403515d5de995a1fb6028e6813d34/ss_22d7d70ee0c403515d5de995a1fb6028e6813d34.1920x1080.jpg?t=1797663832"
-      ],
-      "free": null
-    },
-    {
-      "slug": "dwarf-forge",
-      "store": "steam",
-      "steamAppId": 5251550,
-      "title": "Dwarf Forge",
-      "description": "Forge your own weapons and armor in a chaotic action RPG roguelite for 1–4 dwarves. Battle goblin armies, explore dangerous caverns, ride giant mountain rams, harness celestial powers, and challenge legendary bosses. Master your class and forge your legend.",
-      "genres": [
-        "Action",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Dec 18, 2026",
-      "developers": [
-        "Astral Drifter Games"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5251550/",
-      "priceLabel": "$4.99",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/9a820198305416490cc72478d9105cca072ba6be/header.jpg?t=1797663554",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/bebd499c506ca6cfbbbd37e6506b2037322e9a36/ss_bebd499c506ca6cfbbbd37e6506b2037322e9a36.1920x1080.jpg?t=1797663554",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/9a820198305416490cc72478d9105cca072ba6be/header.jpg?t=1797663554",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/bebd499c506ca6cfbbbd37e6506b2037322e9a36/ss_bebd499c506ca6cfbbbd37e6506b2037322e9a36.1920x1080.jpg?t=1797663554",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/aebbe0db97aadaaecae40b6f974834769f7de214/ss_aebbe0db97aadaaecae40b6f974834769f7de214.1920x1080.jpg?t=1797663554",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/9098dd85df7270612326b1dec596f0c3f6e00572/ss_9098dd85df7270612326b1dec596f0c3f6e00572.1920x1080.jpg?t=1797663554"
-      ],
-      "free": null
-    },
-    {
-      "slug": "cargo-boats",
-      "store": "steam",
-      "steamAppId": 5427820,
-      "title": "Cargo Boats",
-      "description": "Build a little shipping network across an ever-growing world of islands. Draw routes, assign boats, and deliver cargo between coastal towns. Find your rhythm among gentle waves, winding coastlines, and increasingly busy harbors. Can you keep the cargo flowing?",
+      "steamAppId": 5636340,
+      "title": "Life Ruckus",
+      "description": "Build Charm as a kid to shape your looks. Job hunt flop? Get rich on stocks! Spin from school to old age in modern Japan in this board game for up to 4. Face 1,500+ events, invest in stocks drawn from 1,000 fictional companies, see who ends up richest, then relive it all in your Life Album.",
       "genres": [
         "Casual",
         "Simulation",
         "Strategy"
       ],
-      "releaseDate": "Dec 18, 2026",
+      "releaseDate": "Dec 19, 2026",
       "developers": [
-        "Rainier Interactive"
+        "Natsuo Studio"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5427820/",
-      "priceLabel": "$8.99",
-      "originalPriceLabel": "$9.99",
+      "storeUrl": "https://store.steampowered.com/app/5636340/",
+      "priceLabel": "$3.59",
+      "originalPriceLabel": "$3.99",
       "discountPercent": 10,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/93a6c56e1589e0a9ea26acdf3c7e63bf7797b5f7/header.jpg?t=1797663422",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/41d90298ebf7417f281c550ce42747bd1b360f8f/ss_41d90298ebf7417f281c550ce42747bd1b360f8f.1920x1080.jpg?t=1797663422",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/93a6c56e1589e0a9ea26acdf3c7e63bf7797b5f7/header.jpg?t=1797663422",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/ad2b4d333e032f12628f94c321a3692ae44ece75/header.jpg?t=1797673724",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/dc3d1f6aa0898811c4254665b909c82bfae74998/ss_dc3d1f6aa0898811c4254665b909c82bfae74998.1920x1080.jpg?t=1797673724",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/ad2b4d333e032f12628f94c321a3692ae44ece75/header.jpg?t=1797673724",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/41d90298ebf7417f281c550ce42747bd1b360f8f/ss_41d90298ebf7417f281c550ce42747bd1b360f8f.1920x1080.jpg?t=1797663422",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/571be627143db8e20babafee3a1b8d59d5670f81/ss_571be627143db8e20babafee3a1b8d59d5670f81.1920x1080.jpg?t=1797663422",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427820/6632d4d0d526e2d1294208666ec176b85769a1e5/ss_6632d4d0d526e2d1294208666ec176b85769a1e5.1920x1080.jpg?t=1797663422"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/dc3d1f6aa0898811c4254665b909c82bfae74998/ss_dc3d1f6aa0898811c4254665b909c82bfae74998.1920x1080.jpg?t=1797673724",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/70d110c096d5a8dc2e7c92c3a25ee0324a80c2ef/ss_70d110c096d5a8dc2e7c92c3a25ee0324a80c2ef.1920x1080.jpg?t=1797673724",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/c452426354e79e9c3d938c669d2bac8a10a0d95d/ss_c452426354e79e9c3d938c669d2bac8a10a0d95d.1920x1080.jpg?t=1797673724"
       ],
       "free": null
     },
     {
-      "slug": "basecoat-mini-painting-studio",
+      "slug": "rubblebound",
       "store": "steam",
-      "steamAppId": 4468700,
-      "title": "Basecoat: Mini Painting Studio",
-      "description": "Paint your uncolored 3D models for virtual tabletop or color 3D printing, without having to learn Blender! Bucket fill, freehand brushes, automatic highlights, auto UVs and more. Export game-ready miniatures for TaleSpire and Tabletop Simulator, or full-res models you can 3D print.",
+      "steamAppId": 5454370,
+      "title": "Rubblebound",
+      "description": "Rubblebound is a minimalist idle game with roguelite elements. Unleash the balls, build skills, break bricks, upgrade, repeat. And see your power grow in this incremental game.",
       "genres": [
-        "RPG",
-        "Animation & Modeling",
-        "Design & Illustration"
-      ],
-      "releaseDate": "Dec 18, 2026",
-      "developers": [
-        "TitanCraft"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4468700/",
-      "priceLabel": "$29.74",
-      "originalPriceLabel": "$34.99",
-      "discountPercent": 15,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/4a746be42e5b07eb65128abae8c83f929b5e2519/header.jpg?t=1797663306",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/ed4cffec95583270c503b30e529885e7fa5f4b9c/ss_ed4cffec95583270c503b30e529885e7fa5f4b9c.1920x1080.jpg?t=1797663306",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/4a746be42e5b07eb65128abae8c83f929b5e2519/header.jpg?t=1797663306",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/ed4cffec95583270c503b30e529885e7fa5f4b9c/ss_ed4cffec95583270c503b30e529885e7fa5f4b9c.1920x1080.jpg?t=1797663306",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/edeff5e5ac4b84a41daf8280c987fcb66f70d7c1/ss_edeff5e5ac4b84a41daf8280c987fcb66f70d7c1.1920x1080.jpg?t=1797663306",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4468700/b0e82e281d10314e44ab81f55cbf22f760927205/ss_b0e82e281d10314e44ab81f55cbf22f760927205.1920x1080.jpg?t=1797663306"
-      ],
-      "free": null
-    },
-    {
-      "slug": "crack-toss-tm",
-      "store": "steam",
-      "steamAppId": 5607410,
-      "title": "CRACK TOSS!™",
-      "description": "Who knew tossing mints into a butt crack could get this competitive? CRACK TOSS!™ is a slapstick physics puzzle game packed with wild trick shots, ridiculous hazards, and outrageous costumes. Toss mints through challenging obstacles to put an end to one Handyman's smelly problem once and for all!",
-      "genres": [
+        "Action",
         "Casual",
-        "Indie",
-        "Strategy"
+        "Simulation"
       ],
-      "releaseDate": "Dec 18, 2026",
+      "releaseDate": "Dec 19, 2026",
       "developers": [
-        "Red Top Studios™"
+        "Gadeki Games"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5607410/",
-      "priceLabel": "$2.69",
-      "originalPriceLabel": "$2.99",
+      "storeUrl": "https://store.steampowered.com/app/5454370/",
+      "priceLabel": "$4.49",
+      "originalPriceLabel": "$4.99",
       "discountPercent": 10,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/b48802d4ad93e97b381533229910a936396eb32f/header.jpg?t=1797664066",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/581823ac749d5c1bc48cbacfff12f2a2e97bbc07/ss_581823ac749d5c1bc48cbacfff12f2a2e97bbc07.1920x1080.jpg?t=1797664066",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/b48802d4ad93e97b381533229910a936396eb32f/header.jpg?t=1797664066",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/533ccad1af0bb23f0b28026e2c814ecfaf9c8a3c/header.jpg?t=1797672734",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/37f51b5ca2a48919a8d733a8e6c840cd51dc93d5/ss_37f51b5ca2a48919a8d733a8e6c840cd51dc93d5.1920x1080.jpg?t=1797672734",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/533ccad1af0bb23f0b28026e2c814ecfaf9c8a3c/header.jpg?t=1797672734",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/581823ac749d5c1bc48cbacfff12f2a2e97bbc07/ss_581823ac749d5c1bc48cbacfff12f2a2e97bbc07.1920x1080.jpg?t=1797664066",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/5cdd743f7da80a0aff1f64be511db715f53e21e3/ss_5cdd743f7da80a0aff1f64be511db715f53e21e3.1920x1080.jpg?t=1797664066",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/eaf1847149f753d8eac4afa021484224cf4c5f20/ss_eaf1847149f753d8eac4afa021484224cf4c5f20.1920x1080.jpg?t=1797664066"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/37f51b5ca2a48919a8d733a8e6c840cd51dc93d5/ss_37f51b5ca2a48919a8d733a8e6c840cd51dc93d5.1920x1080.jpg?t=1797672734",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/c68826b770c6580e0c90e8b0ac5edd040c2c87ff/ss_c68826b770c6580e0c90e8b0ac5edd040c2c87ff.1920x1080.jpg?t=1797672734",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5454370/61f97406b104e5f721e08e48c98e07f299b0fda0/ss_61f97406b104e5f721e08e48c98e07f299b0fda0.1920x1080.jpg?t=1797672734"
       ],
       "free": null
+    },
+    {
+      "slug": "bodycam",
+      "store": "steam",
+      "steamAppId": 2406770,
+      "title": "Bodycam",
+      "description": "Bodycam is the first tactical multiplayer FPS with a true body-camera view in Unreal Engine 5. Close-quarters combats feel raw and loud. Every angle, callout, and bullet matters. Play Deathmatch, Team Deathmatch, and Wingman on photoreal maps where teamplay, tactics, and clutch skill are key.",
+      "genres": [
+        "Action",
+        "Indie",
+        "Massively Multiplayer"
+      ],
+      "releaseDate": "Jun 7, 2024",
+      "developers": [
+        "Reissad"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2406770/",
+      "priceLabel": "$24.99",
+      "originalPriceLabel": "$33.32",
+      "discountPercent": 25,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.1920x1080.jpg?t=1797531809",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.1920x1080.jpg?t=1797531809"
+      ],
+      "free": null,
+      "priceCompared": true
     },
     {
       "slug": "cyberpunk-2077",
@@ -591,42 +507,6 @@
       ],
       "free": null,
       "priceCompared": true
-    },
-    {
-      "slug": "resident-evil-requiem",
-      "store": "steam",
-      "steamAppId": 3764200,
-      "title": "Resident Evil Requiem",
-      "description": "Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core.",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "releaseDate": "Feb 26, 2026",
-      "developers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "storeUrl": "https://store.steampowered.com/app/3764200/",
-      "priceLabel": "$39.89",
-      "originalPriceLabel": "$69.99",
-      "discountPercent": 43,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1797557257",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1797557257",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1797557257",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.1920x1080.jpg?t=1797557257"
-      ],
-      "free": null,
-      "priceCompared": true,
-      "cheapest": {
-        "store": "Fanatical",
-        "priceLabel": "$34.99",
-        "retailLabel": "$69.99",
-        "savingsPercent": 50,
-        "url": "https://www.cheapshark.com/redirect?dealID=FPbSUKQkDXnOcPWRNPvVD0Nn87bQQNiVzorFp%2BhUH3s%3D"
-      }
     },
     {
       "slug": "red-dead-redemption-2",
@@ -662,6 +542,42 @@
         "retailLabel": "$59.99",
         "savingsPercent": 78,
         "url": "https://www.cheapshark.com/redirect?dealID=HSOeP5tBDY0pqLD5iNdyKrR0pjko1oLC3oihJ%2FaJ438%3D"
+      }
+    },
+    {
+      "slug": "resident-evil-requiem",
+      "store": "steam",
+      "steamAppId": 3764200,
+      "title": "Resident Evil Requiem",
+      "description": "Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Feb 26, 2026",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3764200/",
+      "priceLabel": "$39.89",
+      "originalPriceLabel": "$69.99",
+      "discountPercent": 43,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1797557257",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1797557257",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1797557257",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.1920x1080.jpg?t=1797557257"
+      ],
+      "free": null,
+      "priceCompared": true,
+      "cheapest": {
+        "store": "Fanatical",
+        "priceLabel": "$34.99",
+        "retailLabel": "$69.99",
+        "savingsPercent": 50,
+        "url": "https://www.cheapshark.com/redirect?dealID=FPbSUKQkDXnOcPWRNPvVD0Nn87bQQNiVzorFp%2BhUH3s%3D"
       }
     },
     {
@@ -724,35 +640,6 @@
       "free": null
     },
     {
-      "slug": "food-fight",
-      "store": "steam",
-      "steamAppId": 3853130,
-      "title": "Food Fight",
-      "description": "The ultimate Card Battler with a delicious twist! Food Fight features 15+ Hero Decks &amp; 500+ cards. Engage in deep strategic duels, enjoy chaotic Mini-Games, conquer classic Card Games &amp; grow Flavor Town with idle rewards.",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "Jul 25, 2025",
-      "developers": [
-        "Recoil Mojo"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/3853130/",
-      "priceLabel": "$1.09",
-      "originalPriceLabel": "$9.99",
-      "discountPercent": 89,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/2171cff24fca0fcbd489be911e7bee809f872fcf/header.jpg?t=1793136996",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/291c4fe61db3875ce882b0385ee74473ac89f852/ss_291c4fe61db3875ce882b0385ee74473ac89f852.1920x1080.jpg?t=1793136996",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/2171cff24fca0fcbd489be911e7bee809f872fcf/header.jpg?t=1793136996",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/291c4fe61db3875ce882b0385ee74473ac89f852/ss_291c4fe61db3875ce882b0385ee74473ac89f852.1920x1080.jpg?t=1793136996",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/a7ce3aeb9e6c5c85409a40b5e92a42537d4bea06/ss_a7ce3aeb9e6c5c85409a40b5e92a42537d4bea06.1920x1080.jpg?t=1793136996",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/4ea9ee1925363537e22ae38cdaca7c32e9913039/ss_4ea9ee1925363537e22ae38cdaca7c32e9913039.1920x1080.jpg?t=1793136996"
-      ],
-      "free": null
-    },
-    {
       "slug": "fppb",
       "store": "steam",
       "steamAppId": 3532660,
@@ -809,36 +696,40 @@
       "free": null
     },
     {
-      "slug": "epic-plateup",
-      "store": "epic",
-      "steamAppId": null,
-      "title": "PlateUp!",
-      "description": "PlateUp!",
-      "genres": [],
-      "releaseDate": "",
-      "developers": [
-        "Epic Dev Test Account"
+      "slug": "food-fight",
+      "store": "steam",
+      "steamAppId": 3853130,
+      "title": "Food Fight",
+      "description": "The ultimate Card Battler with a delicious twist! Food Fight features 15+ Hero Decks &amp; 500+ cards. Engage in deep strategic duels, enjoy chaotic Mini-Games, conquer classic Card Games &amp; grow Flavor Town with idle rewards.",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
       ],
-      "storeUrl": "https://store.epicgames.com/en-US/p/plateup-a99631",
-      "priceLabel": "Free now",
-      "originalPriceLabel": "0",
-      "discountPercent": 100,
-      "cardImage": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-      "heroImage": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-      "headerImage": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
-      "screenshots": [],
-      "free": {
-        "status": "current",
-        "from": "2026-12-18T16:00:00.000Z",
-        "until": "2026-12-19T16:00:00.000Z"
-      }
+      "releaseDate": "Jul 25, 2025",
+      "developers": [
+        "Recoil Mojo"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3853130/",
+      "priceLabel": "$1.09",
+      "originalPriceLabel": "$9.99",
+      "discountPercent": 89,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/2171cff24fca0fcbd489be911e7bee809f872fcf/header.jpg?t=1793136996",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/291c4fe61db3875ce882b0385ee74473ac89f852/ss_291c4fe61db3875ce882b0385ee74473ac89f852.1920x1080.jpg?t=1793136996",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/2171cff24fca0fcbd489be911e7bee809f872fcf/header.jpg?t=1793136996",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/291c4fe61db3875ce882b0385ee74473ac89f852/ss_291c4fe61db3875ce882b0385ee74473ac89f852.1920x1080.jpg?t=1793136996",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/a7ce3aeb9e6c5c85409a40b5e92a42537d4bea06/ss_a7ce3aeb9e6c5c85409a40b5e92a42537d4bea06.1920x1080.jpg?t=1793136996",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3853130/4ea9ee1925363537e22ae38cdaca7c32e9913039/ss_4ea9ee1925363537e22ae38cdaca7c32e9913039.1920x1080.jpg?t=1793136996"
+      ],
+      "free": null
     },
     {
-      "slug": "epic-mystery-game-4-holiday-sale-2026",
+      "slug": "epic-mystery-game-5-holiday-sale-2026",
       "store": "epic",
       "steamAppId": null,
-      "title": "Mystery Game 4 - Holiday Sale 2026",
-      "description": "Mystery Game 4 - Holiday Sale 2026",
+      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "description": "Mystery Game 5 - Holiday Sale 2026",
       "genres": [],
       "releaseDate": "",
       "developers": [
@@ -854,6 +745,31 @@
       "screenshots": [],
       "free": {
         "status": "upcoming",
+        "from": "2026-12-20T16:00:00.000Z",
+        "until": "2026-12-21T16:00:00.000Z"
+      }
+    },
+    {
+      "slug": "epic-1000xresist",
+      "store": "epic",
+      "steamAppId": null,
+      "title": "1000xRESIST",
+      "description": "1000xRESIST",
+      "genres": [],
+      "releaseDate": "",
+      "developers": [
+        "Epic Dev Test Account"
+      ],
+      "storeUrl": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
+      "priceLabel": "Free now",
+      "originalPriceLabel": "0",
+      "discountPercent": 100,
+      "cardImage": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "heroImage": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "headerImage": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "screenshots": [],
+      "free": {
+        "status": "current",
         "from": "2026-12-19T16:00:00.000Z",
         "until": "2026-12-20T16:00:00.000Z"
       }
