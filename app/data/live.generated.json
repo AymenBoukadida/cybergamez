@@ -1,40 +1,38 @@
 {
-  "syncedAt": "2026-12-29T07:05:01.508Z",
+  "syncedAt": "2026-12-30T19:30:36.367Z",
   "source": "Steam Store + Epic Games Store + CheapShark",
   "featured": "baldurs-gate-3",
   "trending": [
     "baldurs-gate-3",
-    "bodycam",
-    "elden-ring",
     "call-of-duty-modern-warfare-4",
-    "slay-the-spire-2"
+    "elden-ring"
   ],
   "newReleases": [
-    "santa-needs-you",
-    "sloth-sledding-extreme",
-    "hearthrealm-idle",
-    "ekoman",
-    "game",
-    "seam-of-the-abyss",
-    "game-5673080",
-    "lost-cat-showa-town",
-    "dear-santa-fuck-me",
-    "wok-battle"
+    "remaindr",
+    "where-is-mabel",
+    "starcrown-destinys-guide",
+    "an-incremental-game-about-poo",
+    "international-waters",
+    "wrong-funeral",
+    "pc-market-simulator",
+    "crown-of-debt",
+    "kings-descent",
+    "before-tuonela"
   ],
   "deals": [
     "baldurs-gate-3",
     "elden-ring",
-    "bodycam",
     "cyberpunk-2077",
-    "red-dead-redemption-2",
-    "schedule-i"
+    "bodycam",
+    "resident-evil-requiem",
+    "red-dead-redemption-2"
   ],
   "freebies": {
     "current": [
-      "epic-alien-isolation"
+      "epic-another-crabs-treasure"
     ],
     "upcoming": [
-      "epic-mystery-game-14-holiday-sale-2026"
+      "epic-mystery-game-16-holiday-sale-2026"
     ]
   },
   "weekly": {
@@ -43,78 +41,69 @@
         "last-bake",
         "halfyhalfy",
         "entropic-signal",
-        "naroike",
         "wiggle-town",
-        "shapesfoundry",
+        "naroike",
+        "moto-mouse-stunt-mania",
         "operation-horumus",
-        "moto-mouse-stunt-mania"
+        "core-awakened"
       ],
       "endsAt": "2027-01-04T18:00:00.000Z"
     }
   },
   "news": [
     {
-      "title": "Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
-      "publishedAt": "2026-12-28T12:42:59.000Z",
+      "title": "Remaindr is OUT NOW!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463779264",
+      "publishedAt": "2026-12-30T18:27:02.000Z",
+      "source": "Community Announcements",
+      "summary": "Your employment begins today. Please report to the office. Hey everyone!I'm incredibly excited (and honestly a little nervous) to finally announce that Remaindr is officially available on Steam!What started as a project…",
+      "gameSlug": "remaindr",
+      "gameTitle": "Remaindr"
+    },
+    {
+      "title": "Вышла версия 1.2 русской озвучки Baldur's Gate 3 от EchoForge - липсинк и 10 115 заменённых реплик",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463778278",
+      "publishedAt": "2026-12-30T13:30:54.000Z",
       "source": "PlayGround.ru - официальная группа",
-      "summary": "Исполнитель роли Астариона в Baldur’s Gate 3 Нил Ньюбон выступил в поддержку предстоящего сериала от HBO. В интервью изданию Polygon артист положительно оценил назначение шоураннера Крэйга Мэйзина («Чернобыль», «Одни из…",
+      "summary": "Помните разговор с Шэдоухарт на берегу? Она уже сказала «ничего», а губы ещё секунду что-то договаривают. В версии 1.2 я наконец-то подогнал движения губ под русскую речь во всех трёх актах. А с выхода 1.1 заменил ещё…",
       "gameSlug": "baldurs-gate-3",
       "gameTitle": "Baldur's Gate 3"
     },
     {
-      "title": "Вышла бесплатная полная русская ИИ-озвучка для Baldur's Gate 3 от EchoForge",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
-      "publishedAt": "2026-12-28T09:56:32.000Z",
+      "title": "Игроки Modern Warfare 4 удивились: K/D около 1,2 позволяет попасть в топ-9% и выше",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463778138",
+      "publishedAt": "2026-12-30T13:27:13.000Z",
       "source": "PlayGround.ru - официальная группа",
-      "summary": "Выложил версию 1.1 русской озвучки Baldur's Gate 3. Теперь с ней можно пройти все три акта от создания персонажа до самого финала. Всего я озвучил 154 131 реплику и ещё 1 657 книг, писем и записок для встроенного чтеца.…",
+      "summary": "В Call of Duty: Modern Warfare 4 появилась функция, показывающая, какое место занимают показатели K/D и соотношение побед/поражений в процентах от общей базы игроков. В начале декабря игроки начали делиться результатами…",
+      "gameSlug": "call-of-duty-modern-warfare-4",
+      "gameTitle": "Call of Duty®: Modern Warfare® 4"
+    },
+    {
+      "title": "Baldur's Gate 3 возглавила зимнюю распродажу Steam по выручке - $3,6 млн за неделю",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463775487",
+      "publishedAt": "2026-12-29T17:53:25.000Z",
+      "source": "PlayGround.ru - официальная группа",
+      "summary": "По данным Alinea Analytics, Baldur’s Gate 3 стала самой продаваемой игрой зимней распродажи Steam по объёму выручки. С 22 по 28 декабря было продано 116 тыс. копий, что принесло $3,6 млн. Следом идёт Elden Ring с…",
       "gameSlug": "baldurs-gate-3",
       "gameTitle": "Baldur's Gate 3"
     },
     {
-      "title": "Bodycam HOTFIX · V0.9.4",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463756016",
-      "publishedAt": "2026-12-23T16:00:14.000Z",
-      "source": "Community Announcements",
-      "summary": "HOTFIX V0.9.4This hotfix targets the most frequent crashes reported since the last update.Fixed a crash that could occur when leaving a match or changing mapsAddressed a random crash that could occur when the connection…",
-      "gameSlug": "bodycam",
-      "gameTitle": "Bodycam"
-    },
-    {
-      "title": "Elden Ring возглавила чарты Steam благодаря скидке",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
-      "publishedAt": "2026-12-22T15:21:15.000Z",
+      "title": "Фильм Elden Ring будет напоминать работы Дэвида Линча, считает исполнительница одной из ролей",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
+      "publishedAt": "2026-12-29T12:12:48.000Z",
       "source": "PlayGround.ru - официальная группа",
-      "summary": "Игра Elden Ring вернула себе первое место в еженедельном чарте самых продаваемых игр Steam (без учёта дохода от бесплатных проектов) за 52-ю неделю 2026 года, завершившуюся 22 декабря 2026 года. Новинка Defilade…",
+      "summary": "Кэйли Спейни, исполняющая одну из ролей в предстоящей экранизации Elden Ring, поделилась впечатлениями от игры и рассказала о необычной подготовке актёрского состава к съёмкам. По её словам, режиссёр Алекс Гарленд…",
       "gameSlug": "elden-ring",
       "gameTitle": "ELDEN RING"
     },
     {
-      "title": "Vote for ELDEN RING in the Steam Awards 2026!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
-      "publishedAt": "2026-12-22T14:22:45.000Z",
-      "source": "Community Announcements",
-      "summary": "Thank you, Tarnished, for nominating ELDEN RING for the Steam Awards Hall of Fame.To stand alongside other incredible works from the past 10 years is an honour in itself.We are ever grateful for your passion and…",
-      "gameSlug": "elden-ring",
-      "gameTitle": "ELDEN RING"
-    },
-    {
-      "title": "Bodycam PATCH NOTES · V0.9.3",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731200",
-      "publishedAt": "2026-12-17T17:59:17.000Z",
-      "source": "Community Announcements",
-      "summary": "PATCH NOTES V0.9.3What's new in this patchThis patch moves Bodycam from Unreal Engine 5.5 to Unreal Engine 5.7. Most of this work is not visible, but it is an important foundation for the next updates, and performance…",
-      "gameSlug": "bodycam",
-      "gameTitle": "Bodycam"
-    },
-    {
-      "title": "Santa Needs You! releases on December 29",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724142",
-      "publishedAt": "2026-12-16T11:02:57.000Z",
-      "source": "Community Announcements",
-      "summary": "The elves goofed off. Now Santa needs you. Santa Needs You! comes out on December 29, 2026. There is a Christmas tree in the workshop built from 100,000 gifts, and not one of them is wrapped. Grab up to 3 friends and…",
-      "gameSlug": "santa-needs-you",
-      "gameTitle": "Santa Needs You!"
+      "title": "Steam Global Top Sellers for week of 22 Dec — 29 December 2026",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
+      "source": "SteamDB",
+      "summary": "* EA SPORTS FC™ 27 ; * ELDEN RING ; * Call of Duty®: Modern Warfare® 4 ; * Cyberpunk 2077 ; * Baldur's Gate 3 ; * Red Dead Redemption 2 ; * Steam Deck ; * Escape from Tarkov ; * Forza Horizon 6 ; * Bodycam ; * excluding…",
+      "gameSlug": "call-of-duty-modern-warfare-4",
+      "gameTitle": "Call of Duty®: Modern Warfare® 4"
     }
   ],
   "games": [
@@ -149,31 +138,36 @@
       "priceCompared": true
     },
     {
-      "slug": "bodycam",
+      "slug": "call-of-duty-modern-warfare-4",
       "store": "steam",
-      "steamAppId": 2406770,
-      "title": "Bodycam",
-      "description": "Bodycam is the first tactical multiplayer FPS with a true body-camera view in Unreal Engine 5. Close-quarters combats feel raw and loud. Every angle, callout, and bullet matters. Play Deathmatch, Team Deathmatch, and Wingman on photoreal maps where teamplay, tactics, and clutch skill are key.",
+      "steamAppId": 4435490,
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "description": "War erupts on the Korean Peninsula as North Korea launches an invasion that threatens to destabilize the world in Call of Duty®: Modern Warfare® 4.",
       "genres": [
-        "Action",
-        "Indie",
-        "Massively Multiplayer"
+        "Action"
       ],
-      "releaseDate": "Jun 7, 2024",
+      "releaseDate": "Oct 22, 2026",
       "developers": [
-        "Reissad"
+        "Infinity Ward",
+        "Beenox",
+        "Digital Legends",
+        "Activision Shanghai",
+        "Raven Software",
+        "Treyarch",
+        "Sledgehammer Games",
+        "High Moon Studios"
       ],
-      "storeUrl": "https://store.steampowered.com/app/2406770/",
-      "priceLabel": "$24.99",
-      "originalPriceLabel": "$33.32",
-      "discountPercent": 25,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "storeUrl": "https://store.steampowered.com/app/4435490/",
+      "priceLabel": "$48.99",
+      "originalPriceLabel": "$69.99",
+      "discountPercent": 30,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.1920x1080.jpg?t=1797531809",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.1920x1080.jpg?t=1797531809"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1797360964"
       ],
       "free": null,
       "priceCompared": true
@@ -215,350 +209,280 @@
       }
     },
     {
-      "slug": "call-of-duty-modern-warfare-4",
+      "slug": "remaindr",
       "store": "steam",
-      "steamAppId": 4435490,
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "description": "War erupts on the Korean Peninsula as North Korea launches an invasion that threatens to destabilize the world in Call of Duty®: Modern Warfare® 4.",
+      "steamAppId": 5631780,
+      "title": "Remaindr",
+      "description": "Clock in for your new night shift! Fill your bag and try to make it back. Remaindr is a solo or up to 4-player co-op horror cleaning game inspired by the Backrooms. Sell what you find, upgrade your equipment and explore deeper into the sectors. Keep an eye open: it's not always so peaceful.",
       "genres": [
-        "Action"
+        "Indie"
       ],
-      "releaseDate": "Oct 22, 2026",
+      "releaseDate": "Dec 30, 2026",
       "developers": [
-        "Infinity Ward",
-        "Beenox",
-        "Digital Legends",
-        "Activision Shanghai",
-        "Raven Software",
-        "Treyarch",
-        "Sledgehammer Games",
-        "High Moon Studios"
+        "Emberwave Studios"
       ],
-      "storeUrl": "https://store.steampowered.com/app/4435490/",
-      "priceLabel": "$48.99",
-      "originalPriceLabel": "$69.99",
+      "storeUrl": "https://store.steampowered.com/app/5631780/",
+      "priceLabel": "$5.94",
+      "originalPriceLabel": "$6.99",
+      "discountPercent": 15,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a8d422c66b46500f7c454f45bfa8d2c459965291/header.jpg?t=1798655206",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a54fa9cdc23d242d76fe3137846d7cb5e28bc97f/ss_a54fa9cdc23d242d76fe3137846d7cb5e28bc97f.1920x1080.jpg?t=1798655206",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a8d422c66b46500f7c454f45bfa8d2c459965291/header.jpg?t=1798655206",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a54fa9cdc23d242d76fe3137846d7cb5e28bc97f/ss_a54fa9cdc23d242d76fe3137846d7cb5e28bc97f.1920x1080.jpg?t=1798655206",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/b6f41cdf47c3724f50f71fab8d46c4ef8926ed90/ss_b6f41cdf47c3724f50f71fab8d46c4ef8926ed90.1920x1080.jpg?t=1798655206",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/4610195f75ada3136e9e1ac5ff6cddf73124437a/ss_4610195f75ada3136e9e1ac5ff6cddf73124437a.1920x1080.jpg?t=1798655206"
+      ],
+      "free": null
+    },
+    {
+      "slug": "where-is-mabel",
+      "store": "steam",
+      "steamAppId": 4228330,
+      "title": "WHERE IS MABEL?",
+      "description": "Help Emily find her sister! Explore the library, meet its inhabitants, solve puzzles, and collect notes to uncover the truth in this single-player 2.5D adventure.",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 30, 2026",
+      "developers": [
+        "Kingdom Pots et al"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/4228330/",
+      "priceLabel": "$2.99",
+      "originalPriceLabel": "$4.99",
+      "discountPercent": 40,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/17907775c7e1708030407cb093a32c299ca4ab21/header.jpg?t=1798651159",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/6dda6e11372fe2bc8f4801ffa4c0da53bedf8f32/ss_6dda6e11372fe2bc8f4801ffa4c0da53bedf8f32.1920x1080.jpg?t=1798651159",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/17907775c7e1708030407cb093a32c299ca4ab21/header.jpg?t=1798651159",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/6dda6e11372fe2bc8f4801ffa4c0da53bedf8f32/ss_6dda6e11372fe2bc8f4801ffa4c0da53bedf8f32.1920x1080.jpg?t=1798651159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/3428ce37169b08928970277b05ed57692b0d81da/ss_3428ce37169b08928970277b05ed57692b0d81da.1920x1080.jpg?t=1798651159",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228330/a166fd9de20edf59f47e3d035891261c90cde303/ss_a166fd9de20edf59f47e3d035891261c90cde303.1920x1080.jpg?t=1798651159"
+      ],
+      "free": null
+    },
+    {
+      "slug": "starcrown-destinys-guide",
+      "store": "steam",
+      "steamAppId": 5817960,
+      "title": "Starcrown Destiny's Guide",
+      "description": "A fantasy chess adventure built on the complete rules of classical chess. Explore a world of magic, love, and destiny as you challenge powerful opponents and break an ancient curse. Every move is a choice. The only person who can truly change your destiny is you.",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "releaseDate": "Dec 30, 2026",
+      "developers": [
+        "Susie GY Studio"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5817960/",
+      "priceLabel": "$8.75",
+      "originalPriceLabel": "$12.50",
       "discountPercent": 30,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/55d0a73541c1c4c0297d81cc7eb1b98243d745f0/header.jpg?t=1798650301",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/961894f124b186424a9e10e9fcb147b8640ead35/ss_961894f124b186424a9e10e9fcb147b8640ead35.1920x1080.jpg?t=1798650301",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/55d0a73541c1c4c0297d81cc7eb1b98243d745f0/header.jpg?t=1798650301",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1797360964"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/961894f124b186424a9e10e9fcb147b8640ead35/ss_961894f124b186424a9e10e9fcb147b8640ead35.1920x1080.jpg?t=1798650301",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/bdf220f62ef81e094a77f293e485f4cebc759af6/ss_bdf220f62ef81e094a77f293e485f4cebc759af6.1920x1080.jpg?t=1798650301",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817960/20fec03c183f5ca6170bd10ed2fc94b530e44ece/ss_20fec03c183f5ca6170bd10ed2fc94b530e44ece.1920x1080.jpg?t=1798650301"
       ],
-      "free": null,
-      "priceCompared": true
+      "free": null
     },
     {
-      "slug": "slay-the-spire-2",
+      "slug": "an-incremental-game-about-poo",
       "store": "steam",
-      "steamAppId": 2868840,
-      "title": "Slay the Spire 2",
-      "description": "The iconic roguelike deckbuilder returns. Craft a unique deck, encounter bizarre creatures, and discover relics of immense power in Slay the Spire 2!",
-      "genres": [
-        "Indie",
-        "Strategy",
-        "Early Access"
-      ],
-      "releaseDate": "Mar 5, 2026",
-      "developers": [
-        "Mega Crit"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/2868840/",
-      "priceLabel": "$19.99",
-      "originalPriceLabel": "$24.99",
-      "discountPercent": 20,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1797608977",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1797608977",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1797608977",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg?t=1797608977"
-      ],
-      "free": null,
-      "priceCompared": true
-    },
-    {
-      "slug": "santa-needs-you",
-      "store": "steam",
-      "steamAppId": 5806490,
-      "title": "Santa Needs You!",
-      "description": "The elves goofed off, and now Santa needs you. It's Christmas Eve, and 100,000 gifts are not wrapped. Cut the paper, fold it, tape it, add a ribbon and a bow, then load Santa's sleigh. Play solo or in online co-op for up to 4 players.",
+      "steamAppId": 5602790,
+      "title": "An Incremental Game About Poo",
+      "description": "Feed slimes until they poo gems. Hire a crew, put dung beetles to work and build a tower of poo all the way to the surface. Fight six bosses to the beat, then use Chop (Prestige) to turn your tower into permanent upgrades. Crude, bloody and very much for adults.",
       "genres": [
         "Casual",
         "Indie",
         "Simulation"
       ],
-      "releaseDate": "Dec 28, 2026",
+      "releaseDate": "Dec 30, 2026",
       "developers": [
-        "Titanz Game"
+        "Big Bubba Productions"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5806490/",
-      "priceLabel": "$4.79",
-      "originalPriceLabel": "$5.99",
-      "discountPercent": 20,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/76f9287e52c5c0b3ed29110923d86b3cb8d70761/header.jpg?t=1798522225",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee/ss_b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee.1920x1080.jpg?t=1798522225",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/76f9287e52c5c0b3ed29110923d86b3cb8d70761/header.jpg?t=1798522225",
+      "storeUrl": "https://store.steampowered.com/app/5602790/",
+      "priceLabel": "$3.49",
+      "originalPriceLabel": "$4.99",
+      "discountPercent": 30,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/58dd1cb4dbae20b5f3472b9937de89b993dd0869/header.jpg?t=1798650670",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/756698769cc8b4dd3671dafa95f915dd49cab759/ss_756698769cc8b4dd3671dafa95f915dd49cab759.1920x1080.jpg?t=1798658987",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/58dd1cb4dbae20b5f3472b9937de89b993dd0869/header.jpg?t=1798650670",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee/ss_b652b149f6be9f36d52b2bf6c9ac097ee4ad0eee.1920x1080.jpg?t=1798522225",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/819ce118f739933bf81e83b5ba9473253f42c4c6/ss_819ce118f739933bf81e83b5ba9473253f42c4c6.1920x1080.jpg?t=1798522225",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806490/59035ffab505e24982151ebd42282ce462eaf0ce/ss_59035ffab505e24982151ebd42282ce462eaf0ce.1920x1080.jpg?t=1798522225"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/756698769cc8b4dd3671dafa95f915dd49cab759/ss_756698769cc8b4dd3671dafa95f915dd49cab759.1920x1080.jpg?t=1798658987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/b08e7af27e59093585f6824c2bd104fd8bc0c50a/ss_b08e7af27e59093585f6824c2bd104fd8bc0c50a.1920x1080.jpg?t=1798658987",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5602790/a2e07589fb478ebf06324e93a2936b39bf8e3f8d/ss_a2e07589fb478ebf06324e93a2936b39bf8e3f8d.1920x1080.jpg?t=1798658987"
       ],
       "free": null
     },
     {
-      "slug": "sloth-sledding-extreme",
+      "slug": "international-waters",
       "store": "steam",
-      "steamAppId": 5662810,
-      "title": "Sloth Sledding Extreme",
-      "description": "Shred massive mountains, land wild tricks, and battle monstrous bosses as a sloth! Control each arm to steer and fight. Ride solo, share a sled in up to 4-player co-op, or race in 16-player multiplayer. Chase faster times and bigger scores on Steam leaderboards.",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Racing"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "Craig MacLeod"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5662810/",
-      "priceLabel": "$12.40",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/67139e9af1865467dc8220250dc63253573158e2/header.jpg?t=1798520426",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/f46bab6f4eddb302b189a5b9001fce7f8c19213d/ss_f46bab6f4eddb302b189a5b9001fce7f8c19213d.1920x1080.jpg?t=1798520426",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/67139e9af1865467dc8220250dc63253573158e2/header.jpg?t=1798520426",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/f46bab6f4eddb302b189a5b9001fce7f8c19213d/ss_f46bab6f4eddb302b189a5b9001fce7f8c19213d.1920x1080.jpg?t=1798520426",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/c9d6011d8c96f0d5d0aec688ed60bac9cb61e27a/ss_c9d6011d8c96f0d5d0aec688ed60bac9cb61e27a.1920x1080.jpg?t=1798520426",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662810/25955e8d74d6e9c225761827e1faa232234e3529/ss_25955e8d74d6e9c225761827e1faa232234e3529.1920x1080.jpg?t=1798520426"
-      ],
-      "free": null
-    },
-    {
-      "slug": "hearthrealm-idle",
-      "store": "steam",
-      "steamAppId": 5684440,
-      "title": "Hearthrealm Idle",
-      "description": "Free to play to level 25. One $9.99 purchase unlocks the Full Game: levels 26-60, every zone, dungeon and raid. An idle RPG with the heart of a classic fantasy MMO - a roster of heroes who fight, gather and craft while you're away. Raids, 23 skills and six classes.",
-      "genres": [
-        "Casual",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "ITZyla LLC"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5684440/",
-      "priceLabel": "Free to play",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/e8f7ae735daab194f9d0238797672fa26001d672/header.jpg?t=1798520139",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/56271fd33cd9842e05af2f6fa6b433aa65fb7946/ss_56271fd33cd9842e05af2f6fa6b433aa65fb7946.1920x1080.jpg?t=1798520139",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/e8f7ae735daab194f9d0238797672fa26001d672/header.jpg?t=1798520139",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/56271fd33cd9842e05af2f6fa6b433aa65fb7946/ss_56271fd33cd9842e05af2f6fa6b433aa65fb7946.1920x1080.jpg?t=1798520139",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/ad9024b18fc992b37ca8e30cc8335295d733c4b0/ss_ad9024b18fc992b37ca8e30cc8335295d733c4b0.1920x1080.jpg?t=1798520139",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684440/9e8605fe0c84ec75e5e394b4e353c0e3e79a5e09/ss_9e8605fe0c84ec75e5e394b4e353c0e3e79a5e09.1920x1080.jpg?t=1798520139"
-      ],
-      "free": null
-    },
-    {
-      "slug": "ekoman",
-      "store": "steam",
-      "steamAppId": 4074400,
-      "title": "Ekoman",
-      "description": "Every liar looks like a zombie to Ekoman. Trouble is, nobody else can see it. Even buying apples can set off a street brawl in this third-person action comedy. Dodge flying plates, take on bat-wielding shopkeepers and follow the money through 27 missions.",
+      "steamAppId": 4387550,
+      "title": "International Waters",
+      "description": "International Waters is difficult momentum based platformer that takes you on an adventure through a structureless abstract world.",
       "genres": [
         "Action",
         "Adventure",
         "Casual"
       ],
-      "releaseDate": "Dec 28, 2026",
+      "releaseDate": "Dec 30, 2026",
       "developers": [
-        "Stronsiyum"
+        "Nicholas Avraamides"
       ],
-      "storeUrl": "https://store.steampowered.com/app/4074400/",
-      "priceLabel": "$11.24",
-      "originalPriceLabel": "$14.99",
-      "discountPercent": 25,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/841bfcff63253c60e091fd656ddb7e88a4560773/header.jpg?t=1798517283",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/17ac3e991c53b13f26853101cfe3eb00157885d5/ss_17ac3e991c53b13f26853101cfe3eb00157885d5.1920x1080.jpg?t=1798517283",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/841bfcff63253c60e091fd656ddb7e88a4560773/header.jpg?t=1798517283",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/17ac3e991c53b13f26853101cfe3eb00157885d5/ss_17ac3e991c53b13f26853101cfe3eb00157885d5.1920x1080.jpg?t=1798517283",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/df6df721994a8ca6c40978a38b590e9a100a7c64/ss_df6df721994a8ca6c40978a38b590e9a100a7c64.1920x1080.jpg?t=1798517283",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074400/9853cf3bd2e0b0891bf61b58c2e3e4ba46949c88/ss_9853cf3bd2e0b0891bf61b58c2e3e4ba46949c88.1920x1080.jpg?t=1798517283"
-      ],
-      "free": null
-    },
-    {
-      "slug": "game",
-      "store": "steam",
-      "steamAppId": 5117110,
-      "title": "万古仙途",
-      "description": "览凡仙迢迢道境，观万灵碌碌浮生。 从练气起步，在修炼、经营、战斗与收集之间建立自己的成长循环；当此世仙途抵达瓶颈，便以重修换取永久仙缘，让下一世走得更远。",
-      "genres": [
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "月关林水"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5117110/",
-      "priceLabel": "$3.59",
-      "originalPriceLabel": "$3.99",
-      "discountPercent": 10,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/db1745b886201203d7f29b44ed0810e58b1475c0/header.jpg?t=1798517756",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/b13a4fc59dda2949e03bb0512ca82a14a39de43b/ss_b13a4fc59dda2949e03bb0512ca82a14a39de43b.1920x1080.jpg?t=1798517756",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/db1745b886201203d7f29b44ed0810e58b1475c0/header.jpg?t=1798517756",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/b13a4fc59dda2949e03bb0512ca82a14a39de43b/ss_b13a4fc59dda2949e03bb0512ca82a14a39de43b.1920x1080.jpg?t=1798517756",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/03f78c123253f445599a5142ddd41994f186aac2/ss_03f78c123253f445599a5142ddd41994f186aac2.1920x1080.jpg?t=1798517756",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/2cab19bd9f3895b770b604922cc1d10b790a7828/ss_2cab19bd9f3895b770b604922cc1d10b790a7828.1920x1080.jpg?t=1798517756"
-      ],
-      "free": null
-    },
-    {
-      "slug": "seam-of-the-abyss",
-      "store": "steam",
-      "steamAppId": 5771360,
-      "title": "Seam of the Abyss",
-      "description": "Fight your way down 40 floors and up another 60 in this top-down action RPG. Mix skills across disciplines and face bosses that tear the ground from under you. Go solo, bring your hero into a friend’s world for online co-op, or run your own dedicated server.",
-      "genres": [
-        "Action",
-        "Indie",
-        "RPG"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "NA GAME STUDIO"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5771360/",
-      "priceLabel": "$5.99",
-      "originalPriceLabel": "$9.99",
-      "discountPercent": 40,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/c8843c863d8354f1ceb03ddf4e00c48fc3097865/header.jpg?t=1798516350",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/3f6a145be47023b404a6dd787a76e52712c402b1/ss_3f6a145be47023b404a6dd787a76e52712c402b1.1920x1080.jpg?t=1798516350",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/c8843c863d8354f1ceb03ddf4e00c48fc3097865/header.jpg?t=1798516350",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/3f6a145be47023b404a6dd787a76e52712c402b1/ss_3f6a145be47023b404a6dd787a76e52712c402b1.1920x1080.jpg?t=1798516350",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/e1f453cd5c7e7fb7dc6a1d25cde022e7f100956f/ss_e1f453cd5c7e7fb7dc6a1d25cde022e7f100956f.1920x1080.jpg?t=1798516350",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771360/8df8eb1a0eda23bc5eb4a83cb5bcd6bfb55bedfc/ss_8df8eb1a0eda23bc5eb4a83cb5bcd6bfb55bedfc.1920x1080.jpg?t=1798516350"
-      ],
-      "free": null
-    },
-    {
-      "slug": "game-5673080",
-      "store": "steam",
-      "steamAppId": 5673080,
-      "title": "天尊传奇",
-      "description": "一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源，成为传奇战士的最终王者。 核心玩法",
-      "genres": [
-        "Action",
-        "Massively Multiplayer",
-        "RPG"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "天尊传奇"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5673080/",
-      "priceLabel": "Free to play",
+      "storeUrl": "https://store.steampowered.com/app/4387550/",
+      "priceLabel": "$4.99",
       "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/65fd252cd8a566d2cac2777b2c1253745d89a779/header.jpg?t=1798513670",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/4610225a5e701782273a0ffaf9835e8888c1495e/ss_4610225a5e701782273a0ffaf9835e8888c1495e.1920x1080.jpg?t=1798513670",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/65fd252cd8a566d2cac2777b2c1253745d89a779/header.jpg?t=1798513670",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/d4b97de15704afa7384e5c35602d74a677398c6d/header.jpg?t=1798653587",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/68ff624d99fcbf192150cbcc6660c7521ad4307e/ss_68ff624d99fcbf192150cbcc6660c7521ad4307e.1920x1080.jpg?t=1798653587",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/d4b97de15704afa7384e5c35602d74a677398c6d/header.jpg?t=1798653587",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/4610225a5e701782273a0ffaf9835e8888c1495e/ss_4610225a5e701782273a0ffaf9835e8888c1495e.1920x1080.jpg?t=1798513670",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/df9fb80add06d4719db63efa025bb3ddc66ac309/ss_df9fb80add06d4719db63efa025bb3ddc66ac309.1920x1080.jpg?t=1798513670",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673080/ce5ea0f125902c26aedad8df2ba63f8696c9c711/ss_ce5ea0f125902c26aedad8df2ba63f8696c9c711.1920x1080.jpg?t=1798513670"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/68ff624d99fcbf192150cbcc6660c7521ad4307e/ss_68ff624d99fcbf192150cbcc6660c7521ad4307e.1920x1080.jpg?t=1798653587",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/7f643201e818741edb73e0d379402f40b5b2e4c7/ss_7f643201e818741edb73e0d379402f40b5b2e4c7.1920x1080.jpg?t=1798653587",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/92077d35057104c01ead634ddb8fcd158c7076b7/ss_92077d35057104c01ead634ddb8fcd158c7076b7.1920x1080.jpg?t=1798653587"
       ],
       "free": null
     },
     {
-      "slug": "lost-cat-showa-town",
+      "slug": "wrong-funeral",
       "store": "steam",
-      "steamAppId": 5117710,
-      "title": "Lost Cat Showa Town",
-      "description": "Explore a nostalgic Japanese town as a cat! Wander through the streets, climb onto rooftops, interact with other cats, find food, and discover all kinds of little adventures in Lost Cat Showa Town.",
+      "steamAppId": 5799670,
+      "title": "Wrong Funeral",
+      "description": "First-person horror meets document inspection in a 1987 funeral home. Check death certificates, stamp them and haul the coffins to the incinerator... but some of the dead are still alive. Listen for a heartbeat, choose who to open and survive 25 nights of anomalies.",
       "genres": [
-        "Adventure",
         "Indie"
       ],
-      "releaseDate": "Dec 28, 2026",
+      "releaseDate": "Dec 30, 2026",
       "developers": [
-        "mobaroid"
+        "El Abrigo de Paulo"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5117710/",
+      "storeUrl": "https://store.steampowered.com/app/5799670/",
+      "priceLabel": "$5.99",
+      "discountPercent": 0,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/f1747b941f2409b7973c2a5bd81be8823679c9d1/header.jpg?t=1798649616",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/0be2de77b3f5c47a77cfc737d4784bdf04e59cfe/ss_0be2de77b3f5c47a77cfc737d4784bdf04e59cfe.1920x1080.jpg?t=1798649616",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/f1747b941f2409b7973c2a5bd81be8823679c9d1/header.jpg?t=1798649616",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/0be2de77b3f5c47a77cfc737d4784bdf04e59cfe/ss_0be2de77b3f5c47a77cfc737d4784bdf04e59cfe.1920x1080.jpg?t=1798649616",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/7871eadc4c3d9730fc661b6093edae4be8582498/ss_7871eadc4c3d9730fc661b6093edae4be8582498.1920x1080.jpg?t=1798649616",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5799670/20bf51dbf0eba57f081d101ff98398689018be07/ss_20bf51dbf0eba57f081d101ff98398689018be07.1920x1080.jpg?t=1798649616"
+      ],
+      "free": null
+    },
+    {
+      "slug": "pc-market-simulator",
+      "store": "steam",
+      "steamAppId": 5439270,
+      "title": "PC Market Simulator",
+      "description": "Run your own PC store. Stock shelves, serve customers, repair second-hand tech, and bid at warehouse auctions. Discover after-dark deals, furnish your home, and host LAN tournaments as you grow your business.",
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Dec 30, 2026",
+      "developers": [
+        "Wyrmfang Forge"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5439270/",
       "priceLabel": "$3.39",
       "originalPriceLabel": "$3.99",
       "discountPercent": 15,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/fdfc06a9e296195d534a0959718a8157eed337db/header.jpg?t=1798512662",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/3ebd8989dfb201daf9b80b3661592e4db286a63c/ss_3ebd8989dfb201daf9b80b3661592e4db286a63c.1920x1080.jpg?t=1798512662",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/fdfc06a9e296195d534a0959718a8157eed337db/header.jpg?t=1798512662",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/42f7667a888abc066b38faf5c4de08235c2c746a/header.jpg?t=1798647854",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/c4fd0e45f765274409b6ad27d665cafe6731951c/ss_c4fd0e45f765274409b6ad27d665cafe6731951c.1920x1080.jpg?t=1798647854",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/42f7667a888abc066b38faf5c4de08235c2c746a/header.jpg?t=1798647854",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/3ebd8989dfb201daf9b80b3661592e4db286a63c/ss_3ebd8989dfb201daf9b80b3661592e4db286a63c.1920x1080.jpg?t=1798512662",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/d498eca9aa52a8ebf5efe6bcca56ec1375492aff/ss_d498eca9aa52a8ebf5efe6bcca56ec1375492aff.1920x1080.jpg?t=1798512662",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117710/9364c230edf310d84f07226f6f518719ea4359e5/ss_9364c230edf310d84f07226f6f518719ea4359e5.1920x1080.jpg?t=1798512662"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/c4fd0e45f765274409b6ad27d665cafe6731951c/ss_c4fd0e45f765274409b6ad27d665cafe6731951c.1920x1080.jpg?t=1798647854",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/70fb34c6fd5806eab0f5eee1341d9160ee30100d/ss_70fb34c6fd5806eab0f5eee1341d9160ee30100d.1920x1080.jpg?t=1798647854",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5439270/f6664e94311826237d45ab530334f76318957060/ss_f6664e94311826237d45ab530334f76318957060.1920x1080.jpg?t=1798647854"
       ],
       "free": null
     },
     {
-      "slug": "dear-santa-fuck-me",
+      "slug": "crown-of-debt",
       "store": "steam",
-      "steamAppId": 5767800,
-      "title": "DEAR SANTA, FUCK ME!",
-      "description": "Explicit animations, erotic artwork and six women with Santa on their Christmas wish lists. Sneak through their homes, set ridiculous traps and outsmart the guards in this naughty 2.5D stealth comedy.",
+      "steamAppId": 4843260,
+      "title": "Crown of Debt",
+      "description": "Your savings earn interest. Your debts give the Debt-Shield Fanatic a stronger shield. In Crown of Debt, a single-player card auto battler, recruit from seven kingdoms, scout the enemy and deploy on a hex grid. Win the final battle in Year 25 and the crown is yours, debts and all.",
       "genres": [
-        "Casual",
-        "Indie"
+        "Strategy"
       ],
-      "releaseDate": "Dec 28, 2026",
+      "releaseDate": "Dec 30, 2026",
       "developers": [
-        "Naked Dawn"
+        "南瓜啊南瓜OvO"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5767800/",
-      "priceLabel": "$5.99",
-      "discountPercent": 0,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/b495d907099a1756d14d8c99c5b4af0688cc8846/header.jpg?t=1798512556",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/8d64a6681fca23b85742bb8a74143ce8a4972e65/ss_8d64a6681fca23b85742bb8a74143ce8a4972e65.1920x1080.jpg?t=1798512556",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/b495d907099a1756d14d8c99c5b4af0688cc8846/header.jpg?t=1798512556",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/8d64a6681fca23b85742bb8a74143ce8a4972e65/ss_8d64a6681fca23b85742bb8a74143ce8a4972e65.1920x1080.jpg?t=1798512556",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/16e1f0480a7fcc77431847aca32a021958f1558d/ss_16e1f0480a7fcc77431847aca32a021958f1558d.1920x1080.jpg?t=1798512556",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767800/4d16cf7f2038578db5cf23ef6fcf14f333692676/ss_4d16cf7f2038578db5cf23ef6fcf14f333692676.1920x1080.jpg?t=1798512556"
-      ],
-      "free": null
-    },
-    {
-      "slug": "wok-battle",
-      "store": "steam",
-      "steamAppId": 5822120,
-      "title": "Wok Battle",
-      "description": "A first-person wok cooking battle game for 1-4 players. Cook 20 takeout classics by hand, sabotage rivals, gain the boss's approval, play cooking minigames and gamble to up your gold. Most of all, cook to survive. Solo or online with friends.",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "Dec 28, 2026",
-      "developers": [
-        "Cat Shoe Studios"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/5822120/",
-      "priceLabel": "$5.59",
-      "originalPriceLabel": "$6.99",
+      "storeUrl": "https://store.steampowered.com/app/4843260/",
+      "priceLabel": "$2.39",
+      "originalPriceLabel": "$2.99",
       "discountPercent": 20,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/5108a23d4ff525efcb0c5bee4012a210eed24fea/header.jpg?t=1798511744",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/87570dc67cc404f4e41c764f5275657651b5634f/ss_87570dc67cc404f4e41c764f5275657651b5634f.1920x1080.jpg?t=1798511744",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/5108a23d4ff525efcb0c5bee4012a210eed24fea/header.jpg?t=1798511744",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/8e6c98fbb504a1c52f467756d42c3cec95345db0/header.jpg?t=1798656918",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/bf71b54e19328db909a24aff56ef14e4c5f6122b/ss_bf71b54e19328db909a24aff56ef14e4c5f6122b.1920x1080.jpg?t=1798656918",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/8e6c98fbb504a1c52f467756d42c3cec95345db0/header.jpg?t=1798656918",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/87570dc67cc404f4e41c764f5275657651b5634f/ss_87570dc67cc404f4e41c764f5275657651b5634f.1920x1080.jpg?t=1798511744",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/1a58ff2ea298dcea22a473d79a8ec99c17fc1753/ss_1a58ff2ea298dcea22a473d79a8ec99c17fc1753.1920x1080.jpg?t=1798511744",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822120/35df2af49913725a93047630fa0ff4dd7bbe7e03/ss_35df2af49913725a93047630fa0ff4dd7bbe7e03.1920x1080.jpg?t=1798511744"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/bf71b54e19328db909a24aff56ef14e4c5f6122b/ss_bf71b54e19328db909a24aff56ef14e4c5f6122b.1920x1080.jpg?t=1798656918",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/352170f5d4df05aaa33f8a9eea2a16810844a1d9/ss_352170f5d4df05aaa33f8a9eea2a16810844a1d9.1920x1080.jpg?t=1798656918",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4843260/950859c8556e77c03a039ff5e1a1f6e01de6c5ce/ss_950859c8556e77c03a039ff5e1a1f6e01de6c5ce.1920x1080.jpg?t=1798656918"
+      ],
+      "free": null
+    },
+    {
+      "slug": "kings-descent",
+      "store": "steam",
+      "steamAppId": 5217150,
+      "title": "King's Descent",
+      "description": "Ten floors down, a hundred kinds of monster, magic, crossbows, and a king who never came back. A turn-based, party-based dungeon crawler in the 8-bit style: name up to four adventurers, then fight, bribe, loot and level your way down. Every descent is new. A party that dies stays dead.",
+      "genres": [
+        "Adventure",
+        "RPG"
+      ],
+      "releaseDate": "Dec 30, 2026",
+      "developers": [
+        "Stoneshift Games"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5217150/",
+      "priceLabel": "$4.99",
+      "discountPercent": 0,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/63b13ed552f9c3ea1b33a5f82b5fb6b0e8301aa2/header.jpg?t=1798647716",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/21528b66436104b4b4639979982e4f0602976fed/ss_21528b66436104b4b4639979982e4f0602976fed.1920x1080.jpg?t=1798647716",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/63b13ed552f9c3ea1b33a5f82b5fb6b0e8301aa2/header.jpg?t=1798647716",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/21528b66436104b4b4639979982e4f0602976fed/ss_21528b66436104b4b4639979982e4f0602976fed.1920x1080.jpg?t=1798647716",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/9273addfa0ced12ce809f5b1d57992dfbbede451/ss_9273addfa0ced12ce809f5b1d57992dfbbede451.1920x1080.jpg?t=1798647716",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5217150/7925626b7e429abb32ed82d4c411b32d5e6396a8/ss_7925626b7e429abb32ed82d4c411b32d5e6396a8.1920x1080.jpg?t=1798647716"
+      ],
+      "free": null
+    },
+    {
+      "slug": "before-tuonela",
+      "store": "steam",
+      "steamAppId": 5824390,
+      "title": "Before Tuonela",
+      "description": "Your character has one life. The village you helped build can outlive you. Before Tuonela is a free pixel art survival MMO rooted in Finnish mythology. Share a world with other players, unravel the mystery of the Sampo and live a life worth singing about.",
+      "genres": [
+        "Indie",
+        "Massively Multiplayer",
+        "Free To Play"
+      ],
+      "releaseDate": "Dec 30, 2026",
+      "developers": [
+        "Unstable Entity"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5824390/",
+      "priceLabel": "Free to play",
+      "discountPercent": 0,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798646490",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/7d01a06127749a18b378565a0a7bf7680c573386/ss_7d01a06127749a18b378565a0a7bf7680c573386.1920x1080.jpg?t=1798646490",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798646490",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/7d01a06127749a18b378565a0a7bf7680c573386/ss_7d01a06127749a18b378565a0a7bf7680c573386.1920x1080.jpg?t=1798646490",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/4b79566aff025872179d0df1a0bd18dce94b44d9/ss_4b79566aff025872179d0df1a0bd18dce94b44d9.1920x1080.jpg?t=1798646490",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/35b4539cbe579004d4e3a66bc4a5a54d428aed49/ss_35b4539cbe579004d4e3a66bc4a5a54d428aed49.1920x1080.jpg?t=1798646490"
       ],
       "free": null
     },
@@ -589,6 +513,72 @@
       ],
       "free": null,
       "priceCompared": true
+    },
+    {
+      "slug": "bodycam",
+      "store": "steam",
+      "steamAppId": 2406770,
+      "title": "Bodycam",
+      "description": "Bodycam is the first tactical multiplayer FPS with a true body-camera view in Unreal Engine 5. Close-quarters combats feel raw and loud. Every angle, callout, and bullet matters. Play Deathmatch, Team Deathmatch, and Wingman on photoreal maps where teamplay, tactics, and clutch skill are key.",
+      "genres": [
+        "Action",
+        "Indie",
+        "Massively Multiplayer"
+      ],
+      "releaseDate": "Jun 7, 2024",
+      "developers": [
+        "Reissad"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2406770/",
+      "priceLabel": "$24.99",
+      "originalPriceLabel": "$33.32",
+      "discountPercent": 25,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/5689aeb849dc9ed3d9b70ad1b830d0c94c143138/ss_5689aeb849dc9ed3d9b70ad1b830d0c94c143138.1920x1080.jpg?t=1797531809",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/ad5579da682b0f91c23a895b37089a24dda24258/ss_ad5579da682b0f91c23a895b37089a24dda24258.1920x1080.jpg?t=1797531809",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2/ss_dcf7dfe29365b0bf8e3e30798f7c8be5ac9a3ea2.1920x1080.jpg?t=1797531809"
+      ],
+      "free": null,
+      "priceCompared": true
+    },
+    {
+      "slug": "resident-evil-requiem",
+      "store": "steam",
+      "steamAppId": 3764200,
+      "title": "Resident Evil Requiem",
+      "description": "Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDate": "Feb 26, 2026",
+      "developers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3764200/",
+      "priceLabel": "$39.89",
+      "originalPriceLabel": "$69.99",
+      "discountPercent": 43,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1798076642",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1798076642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1798076642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.1920x1080.jpg?t=1798076642"
+      ],
+      "free": null,
+      "priceCompared": true,
+      "cheapest": {
+        "store": "GameBillet",
+        "priceLabel": "$34.95",
+        "retailLabel": "$69.99",
+        "savingsPercent": 50,
+        "url": "https://www.cheapshark.com/redirect?dealID=DoNlzrRxNTMBecwglvqsZRRHvz5LNglfctV5ru%2BP2Ng%3D"
+      }
     },
     {
       "slug": "red-dead-redemption-2",
@@ -625,36 +615,6 @@
         "savingsPercent": 78,
         "url": "https://www.cheapshark.com/redirect?dealID=HSOeP5tBDY0pqLD5iNdyKrR0pjko1oLC3oihJ%2FaJ438%3D"
       }
-    },
-    {
-      "slug": "schedule-i",
-      "store": "steam",
-      "steamAppId": 3164500,
-      "title": "Schedule I",
-      "description": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more.",
-      "genres": [
-        "Action",
-        "Indie",
-        "Simulation"
-      ],
-      "releaseDate": "Mar 24, 2025",
-      "developers": [
-        "TVGS"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/3164500/",
-      "priceLabel": "$11.99",
-      "originalPriceLabel": "$19.99",
-      "discountPercent": 40,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/ss_74961b6f52d7694b12c272c37d69551fc08a1ccb.1920x1080.jpg?t=1798107365",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/ss_74961b6f52d7694b12c272c37d69551fc08a1ccb.1920x1080.jpg?t=1798107365",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/cf6f4630aec1f9065da3352532e5094613b35975/ss_cf6f4630aec1f9065da3352532e5094613b35975.1920x1080.jpg?t=1798107365",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/b63fe62bed217f2852a2e712b4c57faef67f6b19/ss_b63fe62bed217f2852a2e712b4c57faef67f6b19.1920x1080.jpg?t=1798107365"
-      ],
-      "free": null,
-      "priceCompared": true
     },
     {
       "slug": "last-bake",
@@ -704,13 +664,13 @@
       "priceLabel": "$3.00",
       "originalPriceLabel": "$4.00",
       "discountPercent": 25,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1795872316",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/ba3004733f88afad8d71a7fba2a49f8e586b4bc7/ss_ba3004733f88afad8d71a7fba2a49f8e586b4bc7.1920x1080.jpg?t=1795872316",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1795872316",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1798542683",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/ba3004733f88afad8d71a7fba2a49f8e586b4bc7/ss_ba3004733f88afad8d71a7fba2a49f8e586b4bc7.1920x1080.jpg?t=1798542683",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1798542683",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/ba3004733f88afad8d71a7fba2a49f8e586b4bc7/ss_ba3004733f88afad8d71a7fba2a49f8e586b4bc7.1920x1080.jpg?t=1795872316",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/a72c20826fa651623db4c5d27915bdd78b718176/ss_a72c20826fa651623db4c5d27915bdd78b718176.1920x1080.jpg?t=1795872316",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/e864faeef6077362f074fec1f04ff7468fd0217d/ss_e864faeef6077362f074fec1f04ff7468fd0217d.1920x1080.jpg?t=1795872316"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/ba3004733f88afad8d71a7fba2a49f8e586b4bc7/ss_ba3004733f88afad8d71a7fba2a49f8e586b4bc7.1920x1080.jpg?t=1798542683",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/a72c20826fa651623db4c5d27915bdd78b718176/ss_a72c20826fa651623db4c5d27915bdd78b718176.1920x1080.jpg?t=1798542683",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/e864faeef6077362f074fec1f04ff7468fd0217d/ss_e864faeef6077362f074fec1f04ff7468fd0217d.1920x1080.jpg?t=1798542683"
       ],
       "free": null
     },
@@ -732,42 +692,13 @@
       "priceLabel": "$2.49",
       "originalPriceLabel": "$4.99",
       "discountPercent": 50,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/7a2a17c39eb1451d43c12a39c383f25576080455/header.jpg?t=1797948601",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/e5e651ee66977304423df664ec69702584b8b397/ss_e5e651ee66977304423df664ec69702584b8b397.1920x1080.jpg?t=1797948601",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/7a2a17c39eb1451d43c12a39c383f25576080455/header.jpg?t=1797948601",
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/7a2a17c39eb1451d43c12a39c383f25576080455/header.jpg?t=1798553321",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/e5e651ee66977304423df664ec69702584b8b397/ss_e5e651ee66977304423df664ec69702584b8b397.1920x1080.jpg?t=1798553321",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/7a2a17c39eb1451d43c12a39c383f25576080455/header.jpg?t=1798553321",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/e5e651ee66977304423df664ec69702584b8b397/ss_e5e651ee66977304423df664ec69702584b8b397.1920x1080.jpg?t=1797948601",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/bf6601a510d86ce3492aa3cfa79b9ecc7eec64e9/ss_bf6601a510d86ce3492aa3cfa79b9ecc7eec64e9.1920x1080.jpg?t=1797948601",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/d2bb044d3ed0814dd16d64af63cc8ea46fee4aec/ss_d2bb044d3ed0814dd16d64af63cc8ea46fee4aec.1920x1080.jpg?t=1797948601"
-      ],
-      "free": null
-    },
-    {
-      "slug": "naroike",
-      "store": "steam",
-      "steamAppId": 3566730,
-      "title": "Naroike",
-      "description": "Naroike is a casual side-scrolling game that combines roguelite and hack-and-slash elements. Collect a wide variety of artifacts and use your skills to defeat enemies.",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "releaseDate": "Sep 17, 2025",
-      "developers": [
-        "DarkHarvard"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/3566730/",
-      "priceLabel": "$3.49",
-      "originalPriceLabel": "$4.99",
-      "discountPercent": 30,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/5b8266d01fe620397b3c77ecd7298b471c4793bd/header.jpg?t=1798422334",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/862c7eebc454de7059904e4691386535350ca137/ss_862c7eebc454de7059904e4691386535350ca137.1920x1080.jpg?t=1798422334",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/5b8266d01fe620397b3c77ecd7298b471c4793bd/header.jpg?t=1798422334",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/862c7eebc454de7059904e4691386535350ca137/ss_862c7eebc454de7059904e4691386535350ca137.1920x1080.jpg?t=1798422334",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/dbe3f98ccc8f38146d013f8bf272636032f0b6ed/ss_dbe3f98ccc8f38146d013f8bf272636032f0b6ed.1920x1080.jpg?t=1798422334",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/e96bdda1586015f9638503970fd4994f63ba9d1e/ss_e96bdda1586015f9638503970fd4994f63ba9d1e.1920x1080.jpg?t=1798422334"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/e5e651ee66977304423df664ec69702584b8b397/ss_e5e651ee66977304423df664ec69702584b8b397.1920x1080.jpg?t=1798553321",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/bf6601a510d86ce3492aa3cfa79b9ecc7eec64e9/ss_bf6601a510d86ce3492aa3cfa79b9ecc7eec64e9.1920x1080.jpg?t=1798553321",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529590/d2bb044d3ed0814dd16d64af63cc8ea46fee4aec/ss_d2bb044d3ed0814dd16d64af63cc8ea46fee4aec.1920x1080.jpg?t=1798553321"
       ],
       "free": null
     },
@@ -801,59 +732,31 @@
       "free": null
     },
     {
-      "slug": "shapesfoundry",
+      "slug": "naroike",
       "store": "steam",
-      "steamAppId": 4851520,
-      "title": "ShapesFoundry",
-      "description": "Design your own PC sensor panel in 2D or real 3D. Turn CPU and GPU temps, load, fans and FPS into live dashboards with glass, liquid, smoke and particles. Show them on a second screen or as an overlay on top of your game.",
+      "steamAppId": 3566730,
+      "title": "Naroike",
+      "description": "Naroike is a casual side-scrolling game that combines roguelite and hack-and-slash elements. Collect a wide variety of artifacts and use your skills to defeat enemies.",
       "genres": [
-        "Design & Illustration",
-        "Utilities"
-      ],
-      "releaseDate": "Jul 6, 2026",
-      "developers": [
-        "Black Racoon"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4851520/",
-      "priceLabel": "$19.99",
-      "originalPriceLabel": "$24.99",
-      "discountPercent": 20,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/2bd7c7843a7e32ad4dfbd55f51e2471a14f3e426/header.jpg?t=1798365213",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/c09ef444188c0d220ccce5c6d74c59feebb32202/ss_c09ef444188c0d220ccce5c6d74c59feebb32202.1920x1080.jpg?t=1798365213",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/2bd7c7843a7e32ad4dfbd55f51e2471a14f3e426/header.jpg?t=1798365213",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/c09ef444188c0d220ccce5c6d74c59feebb32202/ss_c09ef444188c0d220ccce5c6d74c59feebb32202.1920x1080.jpg?t=1798365213",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/f6a3d42494fb5e797cb19b5ff0a46e1735e1fc3f/ss_f6a3d42494fb5e797cb19b5ff0a46e1735e1fc3f.1920x1080.jpg?t=1798365213",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/333a9159bc950e22bae33db47bcb02220b4641ae/ss_333a9159bc950e22bae33db47bcb02220b4641ae.1920x1080.jpg?t=1798365213"
-      ],
-      "free": null
-    },
-    {
-      "slug": "operation-horumus",
-      "store": "steam",
-      "steamAppId": 4696260,
-      "title": "Operation: Horumus",
-      "description": "Combine eight modules into 120 defense builds in a deadpan political-satire tower defense. Clear a 10-stage story campaign, master a 100-stage maze, and stop every tanker crossing the Strait of Horumus.",
-      "genres": [
+        "Action",
         "Casual",
-        "Indie",
-        "Strategy"
+        "Indie"
       ],
-      "releaseDate": "Nov 15, 2026",
+      "releaseDate": "Sep 17, 2025",
       "developers": [
-        "ARK Company"
+        "DarkHarvard"
       ],
-      "storeUrl": "https://store.steampowered.com/app/4696260/",
-      "priceLabel": "$1.49",
-      "originalPriceLabel": "$2.99",
-      "discountPercent": 50,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/0f67c9d4b08a414477d0d95b85418cbf2f83a2ec/header.jpg?t=1796394593",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/08515416bf587c96c658203a2ff45f4a08d60767/ss_08515416bf587c96c658203a2ff45f4a08d60767.1920x1080.jpg?t=1796394593",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/0f67c9d4b08a414477d0d95b85418cbf2f83a2ec/header.jpg?t=1796394593",
+      "storeUrl": "https://store.steampowered.com/app/3566730/",
+      "priceLabel": "$3.49",
+      "originalPriceLabel": "$4.99",
+      "discountPercent": 30,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/5b8266d01fe620397b3c77ecd7298b471c4793bd/header.jpg?t=1798422334",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/862c7eebc454de7059904e4691386535350ca137/ss_862c7eebc454de7059904e4691386535350ca137.1920x1080.jpg?t=1798422334",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/5b8266d01fe620397b3c77ecd7298b471c4793bd/header.jpg?t=1798422334",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/08515416bf587c96c658203a2ff45f4a08d60767/ss_08515416bf587c96c658203a2ff45f4a08d60767.1920x1080.jpg?t=1796394593",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/17661f39805eb13f750c140c76ebc1da408f7554/ss_17661f39805eb13f750c140c76ebc1da408f7554.1920x1080.jpg?t=1796394593",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/edf6df2158e236ea00bff0a4d8b1ca66fba771cb/ss_edf6df2158e236ea00bff0a4d8b1ca66fba771cb.1920x1080.jpg?t=1796394593"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/862c7eebc454de7059904e4691386535350ca137/ss_862c7eebc454de7059904e4691386535350ca137.1920x1080.jpg?t=1798422334",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/dbe3f98ccc8f38146d013f8bf272636032f0b6ed/ss_dbe3f98ccc8f38146d013f8bf272636032f0b6ed.1920x1080.jpg?t=1798422334",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566730/e96bdda1586015f9638503970fd4994f63ba9d1e/ss_e96bdda1586015f9638503970fd4994f63ba9d1e.1920x1080.jpg?t=1798422334"
       ],
       "free": null
     },
@@ -887,31 +790,31 @@
       "free": null
     },
     {
-      "slug": "medieval-adventure",
+      "slug": "operation-horumus",
       "store": "steam",
-      "steamAppId": 5032890,
-      "title": "Medieval Adventure",
-      "description": "Build a medieval settlement into a thriving regional power. Manage villagers, production, seasons and trade; explore a living world, establish resource outposts, forge alliances, and defend your people from bandits and hardship.",
+      "steamAppId": 4696260,
+      "title": "Operation: Horumus",
+      "description": "Combine eight modules into 120 defense builds in a deadpan political-satire tower defense. Clear a 10-stage story campaign, master a 100-stage maze, and stop every tanker crossing the Strait of Horumus.",
       "genres": [
-        "Adventure",
+        "Casual",
         "Indie",
-        "Simulation"
+        "Strategy"
       ],
-      "releaseDate": "Nov 20, 2026",
+      "releaseDate": "Nov 15, 2026",
       "developers": [
-        "Fantasy-Gaming"
+        "ARK Company"
       ],
-      "storeUrl": "https://store.steampowered.com/app/5032890/",
-      "priceLabel": "$7.49",
-      "originalPriceLabel": "$9.99",
-      "discountPercent": 25,
-      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/9a6d3168e3c5b9929c7c0c8a8e7c38ba7d7396d8/header.jpg?t=1798235180",
-      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/8be36f192e825a1f2c30c4c90d7c8262f9b02648/ss_8be36f192e825a1f2c30c4c90d7c8262f9b02648.1920x1080.jpg?t=1798235180",
-      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/9a6d3168e3c5b9929c7c0c8a8e7c38ba7d7396d8/header.jpg?t=1798235180",
+      "storeUrl": "https://store.steampowered.com/app/4696260/",
+      "priceLabel": "$1.49",
+      "originalPriceLabel": "$2.99",
+      "discountPercent": 50,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/0f67c9d4b08a414477d0d95b85418cbf2f83a2ec/header.jpg?t=1796394593",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/08515416bf587c96c658203a2ff45f4a08d60767/ss_08515416bf587c96c658203a2ff45f4a08d60767.1920x1080.jpg?t=1796394593",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/0f67c9d4b08a414477d0d95b85418cbf2f83a2ec/header.jpg?t=1796394593",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/8be36f192e825a1f2c30c4c90d7c8262f9b02648/ss_8be36f192e825a1f2c30c4c90d7c8262f9b02648.1920x1080.jpg?t=1798235180",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/7580b3972612b3fd7d05f500a155c62c6c8f9336/ss_7580b3972612b3fd7d05f500a155c62c6c8f9336.1920x1080.jpg?t=1798235180",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/114ccf5dad823aa927c5dc8db7bde1dad0d3ea53/ss_114ccf5dad823aa927c5dc8db7bde1dad0d3ea53.1920x1080.jpg?t=1798235180"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/08515416bf587c96c658203a2ff45f4a08d60767/ss_08515416bf587c96c658203a2ff45f4a08d60767.1920x1080.jpg?t=1796394593",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/17661f39805eb13f750c140c76ebc1da408f7554/ss_17661f39805eb13f750c140c76ebc1da408f7554.1920x1080.jpg?t=1796394593",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696260/edf6df2158e236ea00bff0a4d8b1ca66fba771cb/ss_edf6df2158e236ea00bff0a4d8b1ca66fba771cb.1920x1080.jpg?t=1796394593"
       ],
       "free": null
     },
@@ -944,36 +847,68 @@
       "free": null
     },
     {
-      "slug": "epic-alien-isolation",
-      "store": "epic",
-      "steamAppId": null,
-      "title": "Alien: Isolation",
-      "description": "Alien: Isolation",
-      "genres": [],
-      "releaseDate": "",
-      "developers": [
-        "Epic Dev Test Account"
+      "slug": "shapesfoundry",
+      "store": "steam",
+      "steamAppId": 4851520,
+      "title": "ShapesFoundry",
+      "description": "Design your own PC sensor panel in 2D or real 3D. Turn CPU and GPU temps, load, fans and FPS into live dashboards with glass, liquid, smoke and particles. Show them on a second screen or as an overlay on top of your game.",
+      "genres": [
+        "Design & Illustration",
+        "Utilities"
       ],
-      "storeUrl": "https://store.epicgames.com/en-US/p/alien-isolation",
-      "priceLabel": "Free now",
-      "originalPriceLabel": "0",
-      "discountPercent": 100,
-      "cardImage": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-      "heroImage": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-      "headerImage": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-      "screenshots": [],
-      "free": {
-        "status": "current",
-        "from": "2026-12-28T16:00:00.000Z",
-        "until": "2026-12-29T16:00:00.000Z"
-      }
+      "releaseDate": "Jul 6, 2026",
+      "developers": [
+        "Black Racoon"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/4851520/",
+      "priceLabel": "$19.99",
+      "originalPriceLabel": "$24.99",
+      "discountPercent": 20,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/2bd7c7843a7e32ad4dfbd55f51e2471a14f3e426/header.jpg?t=1798365213",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/c09ef444188c0d220ccce5c6d74c59feebb32202/ss_c09ef444188c0d220ccce5c6d74c59feebb32202.1920x1080.jpg?t=1798365213",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/2bd7c7843a7e32ad4dfbd55f51e2471a14f3e426/header.jpg?t=1798365213",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/c09ef444188c0d220ccce5c6d74c59feebb32202/ss_c09ef444188c0d220ccce5c6d74c59feebb32202.1920x1080.jpg?t=1798365213",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/f6a3d42494fb5e797cb19b5ff0a46e1735e1fc3f/ss_f6a3d42494fb5e797cb19b5ff0a46e1735e1fc3f.1920x1080.jpg?t=1798365213",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/333a9159bc950e22bae33db47bcb02220b4641ae/ss_333a9159bc950e22bae33db47bcb02220b4641ae.1920x1080.jpg?t=1798365213"
+      ],
+      "free": null
     },
     {
-      "slug": "epic-mystery-game-14-holiday-sale-2026",
+      "slug": "medieval-adventure",
+      "store": "steam",
+      "steamAppId": 5032890,
+      "title": "Medieval Adventure",
+      "description": "Build a medieval settlement into a thriving regional power. Manage villagers, production, seasons and trade; explore a living world, establish resource outposts, forge alliances, and defend your people from bandits and hardship.",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "releaseDate": "Nov 20, 2026",
+      "developers": [
+        "Fantasy-Gaming"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/5032890/",
+      "priceLabel": "$7.49",
+      "originalPriceLabel": "$9.99",
+      "discountPercent": 25,
+      "cardImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/9a6d3168e3c5b9929c7c0c8a8e7c38ba7d7396d8/header.jpg?t=1798235180",
+      "heroImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/8be36f192e825a1f2c30c4c90d7c8262f9b02648/ss_8be36f192e825a1f2c30c4c90d7c8262f9b02648.1920x1080.jpg?t=1798235180",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/9a6d3168e3c5b9929c7c0c8a8e7c38ba7d7396d8/header.jpg?t=1798235180",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/8be36f192e825a1f2c30c4c90d7c8262f9b02648/ss_8be36f192e825a1f2c30c4c90d7c8262f9b02648.1920x1080.jpg?t=1798235180",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/7580b3972612b3fd7d05f500a155c62c6c8f9336/ss_7580b3972612b3fd7d05f500a155c62c6c8f9336.1920x1080.jpg?t=1798235180",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032890/114ccf5dad823aa927c5dc8db7bde1dad0d3ea53/ss_114ccf5dad823aa927c5dc8db7bde1dad0d3ea53.1920x1080.jpg?t=1798235180"
+      ],
+      "free": null
+    },
+    {
+      "slug": "epic-mystery-game-16-holiday-sale-2026",
       "store": "epic",
       "steamAppId": null,
-      "title": "Mystery Game 14 - Holiday Sale 2026",
-      "description": "Mystery Game 14 - Holiday Sale 2026",
+      "title": "Mystery Game 16 - Holiday Sale 2026",
+      "description": "Mystery Game 16 - Holiday Sale 2026",
       "genres": [],
       "releaseDate": "",
       "developers": [
@@ -989,8 +924,33 @@
       "screenshots": [],
       "free": {
         "status": "upcoming",
-        "from": "2026-12-29T16:00:00.000Z",
-        "until": "2026-12-30T16:00:00.000Z"
+        "from": "2026-12-31T16:00:00.000Z",
+        "until": "2027-01-07T16:00:00.000Z"
+      }
+    },
+    {
+      "slug": "epic-another-crabs-treasure",
+      "store": "epic",
+      "steamAppId": null,
+      "title": "Another Crab's Treasure",
+      "description": "Another Crab's Treasure",
+      "genres": [],
+      "releaseDate": "",
+      "developers": [
+        "Epic Dev Test Account"
+      ],
+      "storeUrl": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
+      "priceLabel": "Free now",
+      "originalPriceLabel": "0",
+      "discountPercent": 100,
+      "cardImage": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "heroImage": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "headerImage": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "screenshots": [],
+      "free": {
+        "status": "current",
+        "from": "2026-12-30T16:00:00.000Z",
+        "until": "2026-12-31T16:00:00.000Z"
       }
     }
   ]
